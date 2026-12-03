@@ -1,0 +1,16 @@
+# временный профиль headless-браузера, которым снимались превью
+.chrome/
+.chrome2/
+.chrome3/
+.chrome4/
+
+# служебный мусор
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# локальные черновики
+_*.html
+_*.png
