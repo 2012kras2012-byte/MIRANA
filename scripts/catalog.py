@@ -42,6 +42,11 @@ GALLERY_END = "<!-- CATALOG:GALLERY:END -->"
 BOT_URL = "https://t.me/MIRANA_NS_bot"
 OUT_W, OUT_H = 900, 1125
 
+
+def bot_link(item: dict) -> str:
+    """Ссылка в бота с конкретным образом: бот откроет этот образ сразу."""
+    return f"{BOT_URL}?start=obra_{item['id']}"
+
 TRANSLIT = {
     "а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ё": "e", "ж": "zh",
     "з": "z", "и": "i", "й": "j", "к": "k", "л": "l", "м": "m", "н": "n", "о": "o",
@@ -136,7 +141,7 @@ def render_tiles(data: dict) -> str:
         badge = '          <span class="tile-new">Новое</span>\n' if item.get("new") else ""
         meta_desc = f'\n            <span class="tile-desc">{desc}</span>' if desc else ""
         blocks.append(
-            f'        <a class="tile" href="{BOT_URL}" data-cat="{item["category"]}">\n'
+            f'        <a class="tile" href="{bot_link(item)}" data-cat="{item["category"]}">\n'
             f'          <img src="{item["file"]}" alt="{alt}" loading="lazy" width="{OUT_W}" height="{OUT_H}">\n'
             f'{badge}'
             f'          <span class="tile-idx">{index:02d}</span>\n'
