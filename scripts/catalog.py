@@ -93,7 +93,8 @@ def count_word(n: int) -> str:
 
 def active_items(data: dict) -> list[dict]:
     items = [i for i in data["items"] if i.get("active", True)]
-    return sorted(items, key=lambda i: (i.get("order", i["id"]), i["id"]))
+    # свежие образы — первыми, внутри группы порядок добавления
+    return sorted(items, key=lambda i: (0 if i.get("new") else 1, i.get("order", i["id"]), i["id"]))
 
 
 def category_title(data: dict, cat_id: str) -> str:
