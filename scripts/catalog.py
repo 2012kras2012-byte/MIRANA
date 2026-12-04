@@ -36,6 +36,8 @@ HTML = ROOT / "index.html"
 
 CHIPS_START = "<!-- CATALOG:CHIPS:START -->"
 CHIPS_END = "<!-- CATALOG:CHIPS:END -->"
+SUB_START = "<!-- CATALOG:SUB:START -->"
+SUB_END = "<!-- CATALOG:SUB:END -->"
 GALLERY_START = "<!-- CATALOG:GALLERY:START -->"
 GALLERY_END = "<!-- CATALOG:GALLERY:END -->"
 
@@ -153,6 +155,17 @@ def render_tiles(data: dict) -> str:
     return "\n\n".join(blocks)
 
 
+def render_sub(data: dict) -> str:
+    items = active_items(data)
+    cats = []
+    for category in data.get("categories", []):
+        if any(i["category"] == category["id"] for i in items):
+            cats.append(category["title"].lower())
+    tail = f": {', '.join(cats)}." if cats else "."
+    return (f'В каталоге <span data-catalog-count>{len(items)} {count_word(len(items))}</span>{tail} '
+            f'Коллекция пополняется каждую неделю — новые образы приходят и в бота.')
+
+
 def build(data: dict | None = None) -> int:
     data = data or load()
     html = HTML.read_text(encoding="utf-8")
@@ -164,15 +177,16 @@ def build(data: dict | None = None) -> int:
         return 1
 
     for start, end, body in (
-        (CHIPS_START, CHIPS_END, render_chips(data)),
-        (GALLERY_START, GALLERY_END, render_tiles(data)),
+        (CHIPS_START, CHIPS_END, "\n" + render_chips(data) + "\n        "),
+        (GALLERY_START, GALLERY_END, "\n        " + render_tiles(data) + "\n\n        "),
+        (SUB_START, SUB_END, render_sub(data)),
     ):
         if start not in html or end not in html:
             print(f"× В index.html нет маркеров {start} / {end}")
             return 1
         head, rest = html.split(start, 1)
         _, tail = rest.split(end, 1)
-        html = f"{head}{start}\n{body}\n        {end}{tail}"
+        html = f"{head}{start}{body}{end}{tail}"
 
     html = re.sub(
         r"<span data-catalog-count>[^<]*</span>",
