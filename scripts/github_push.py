@@ -95,7 +95,8 @@ def collect_files() -> list[tuple[str, Path]]:
         if not path.is_file():
             continue
         rel = path.relative_to(ROOT)
-        if any(part in SKIP_DIRS or part.startswith(SKIP_PREFIXES) for part in rel.parts):
+        if any(part in SKIP_DIRS or part.startswith(SKIP_PREFIXES) or part.startswith("_")
+               for part in rel.parts):
             continue
         if path.suffix in SKIP_SUFFIXES:
             continue
