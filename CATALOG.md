@@ -93,6 +93,47 @@ python scripts/catalog.py rename utro --title "Утро в спальне" --des
 
 Счётчик в подзаголовке («В каталоге 15 образов…») тоже обновляется автоматически.
 
+## Переход с сайта в бота (deep link)
+
+Сайт — витрина: **на нём ничего не покупается**. Человек смотрит образы, нажимает
+на понравившийся и попадает в бота уже с этим образом.
+
+Каждая карточка ведёт не просто в бота, а в конкретный образ:
+
+```
+https://t.me/MIRANA_NS_bot?start=obra_12
+```
+
+`obra_12` — это `id` из `catalog.json`. Ссылку подставляет `scripts/catalog.py`
+при сборке галереи, руками ничего писать не нужно.
+
+Чтобы бот открывал выбранный образ, в `main.py` нужен разбор payload:
+
+```python
+from aiogram.filters import CommandStart, CommandObject
+
+@dp.message(CommandStart(deep_link=True))
+async def start_with_payload(message: types.Message, command: CommandObject):
+    payload = (command.args or "").strip()
+    template_id = None
+    if payload.startswith("obra_"):
+        try:
+            template_id = int(payload[5:])
+        except ValueError:
+            template_id = None
+    if template_id and template_id in TEMPLATE_FILES:
+        # открыть галерею/экран образа с этим шаблоном
+        await open_gallery(message, preselect=template_id)
+    else:
+        await open_gallery(message)
+```
+
+Пока патч не выкачен, `?start=obra_12` работает как обычный вход в бота —
+Telegram передаст параметр, бот его просто проигнорирует. Ничего не ломается.
+
+Тот же формат payload (`obra_<id>`) годится для MAX и VK: у них свои схемы
+ссылок, а значение параметра остаётся прежним — каталог от платформы не зависит.
+
 ## Что нужно сделать в боте (патч `main.py`)
 
 Сейчас бот берёт шаблоны из списка `TEMPLATE_CATALOG` и качает картинки из
