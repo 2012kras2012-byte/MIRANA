@@ -398,6 +398,32 @@ h3{font-size:17px;font-weight:600;letter-spacing:.01em;margin:0}
 .ok li::before{content:"✓"}
 .no li::before{content:"×";border-color:rgba(255,255,255,.14);color:var(--muted-2)}
 .no li{color:#96907F}
+/* ---------- примеры кадров ---------- */
+.shots{margin-top:34px;display:flex;flex-direction:column;gap:30px}
+.shots-label{margin:0 0 14px;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase}
+.shots-label.ok{color:var(--gold-light)}
+.shots-label.no{color:var(--muted-2)}
+.shots-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.shot{margin:0;position:relative}
+.shot img{
+  width:100%;aspect-ratio:4/5;object-fit:cover;display:block;
+  border-radius:14px;border:1px solid var(--line);background:var(--panel);
+}
+.shot figcaption{margin-top:9px;font-size:11.5px;line-height:1.45;color:var(--muted)}
+.shot::after{
+  position:absolute;top:10px;left:10px;width:24px;height:24px;border-radius:50%;
+  display:grid;place-items:center;font-size:12px;line-height:1;
+  background:rgba(8,8,10,.66);backdrop-filter:blur(6px);
+}
+.shot.ok::after{content:"✓";color:var(--gold-light);border:1px solid rgba(201,168,106,.65)}
+.shot.no::after{content:"×";color:#B9AE9B;border:1px solid rgba(255,255,255,.18)}
+.shot.no img{filter:saturate(.7) brightness(.8)}
+.shot.no figcaption{color:var(--muted-2)}
+@media (max-width:900px){
+  .shots-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .shot figcaption{font-size:11px}
+}
+
 .guide-out{
   margin:20px 0 0;font-size:13px;color:var(--muted);display:flex;gap:12px;align-items:flex-start;
 }
@@ -1018,6 +1044,52 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity .8s ease, transfo
       <p class="sec-sub reveal">Для каждого человека — одно чёткое фото, где хорошо видно лицо.
         Обычные снимки с телефона подойдут: селфи или кадр, сделанный кем-то другим.
         Чем лучше видно лицо, тем больше сходство.</p>
+
+      <div class="shots reveal">
+        <div class="shots-row">
+          <p class="shots-label ok">Подойдёт — с такими получится</p>
+          <div class="shots-grid">
+            <figure class="shot ok">
+              <img src="img/guide/ok-1.webp" alt="Селфи у окна при дневном свете, лицо крупно" loading="lazy" width="640" height="800">
+              <figcaption>Дневной свет у окна, лицо крупно</figcaption>
+            </figure>
+            <figure class="shot ok">
+              <img src="img/guide/ok-2.webp" alt="Селфи на улице в облачный день" loading="lazy" width="640" height="800">
+              <figcaption>Улица, облачный день — ровный свет</figcaption>
+            </figure>
+            <figure class="shot ok">
+              <img src="img/guide/ok-3.webp" alt="Портрет, снятый другим человеком в кафе" loading="lazy" width="640" height="800">
+              <figcaption>Снял кто-то другой, лицо видно целиком</figcaption>
+            </figure>
+            <figure class="shot ok">
+              <img src="img/guide/ok-4.webp" alt="Селфи вечером при мягком свете лампы" loading="lazy" width="640" height="800">
+              <figcaption>Вечером — с мягким светом лампы</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="shots-row">
+          <p class="shots-label no">Не подойдёт — так не получится</p>
+          <div class="shots-grid">
+            <figure class="shot no">
+              <img src="img/guide/no-1.webp" alt="Тёмный кадр, лицо в тени, свет сзади" loading="lazy" width="640" height="800">
+              <figcaption>Темно, лицо в тени, свет сзади</figcaption>
+            </figure>
+            <figure class="shot no">
+              <img src="img/guide/no-2.webp" alt="Селфи в солнечных очках и широкой шляпе" loading="lazy" width="640" height="800">
+              <figcaption>Очки и шляпа закрывают лицо</figcaption>
+            </figure>
+            <figure class="shot no">
+              <img src="img/guide/no-3.webp" alt="Селфи с сильным фильтром и «пластиковой» кожей" loading="lazy" width="640" height="800">
+              <figcaption>Сильный фильтр: кожа «пластик»</figcaption>
+            </figure>
+            <figure class="shot no">
+              <img src="img/guide/no-4.webp" alt="Групповое фото издалека, лица мелкие" loading="lazy" width="640" height="800">
+              <figcaption>Групповое фото издалека — лица не видно</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
 
       <div class="guide reveal" style="margin-top:34px">
         <div class="ok">

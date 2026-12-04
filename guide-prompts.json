@@ -1,0 +1,64 @@
+{
+  "model": "openai/gpt-image-2.6-flare",
+  "size": "1024x1280",
+  "quality": "high",
+  "note": "Наглядный гид «какие фото подойдут». 4 удачных кадра и 4 типичные ошибки.",
+  "items": [
+    {
+      "name": "guide-ok-1",
+      "file": "img/guide/ok-1.webp",
+      "title": "Дневной свет у окна",
+      "mode": "generate",
+      "prompt": "Natural selfie of a woman in her early thirties standing by a window in soft daylight, no makeup, light freckles, neutral calm expression, face fills most of the frame, eyes clearly visible, natural skin texture with pores, clean daylight white balance, ordinary phone camera look, vertical 4:5, no text"
+    },
+    {
+      "name": "guide-ok-2",
+      "file": "img/guide/ok-2.webp",
+      "title": "Улица, облачный день",
+      "mode": "generate",
+      "prompt": "Selfie of a woman in her forties outdoors on an overcast day, hair down, no sunglasses, no hat, face close to the camera, even soft light on the face, natural colours, calm expression, phone camera look, vertical 4:5, no text"
+    },
+    {
+      "name": "guide-ok-3",
+      "file": "img/guide/ok-3.webp",
+      "title": "Портрет, снятый другим человеком",
+      "mode": "generate",
+      "prompt": "Candid portrait of a woman sitting by a cafe window in daylight, photographed by another person from about one and a half meters, face large and clearly lit in the frame, relaxed half-smile, eyes visible, natural skin texture, shallow depth of field, vertical 4:5, no text"
+    },
+    {
+      "name": "guide-ok-4",
+      "file": "img/guide/ok-4.webp",
+      "title": "Вечер, мягкий свет лампы",
+      "mode": "generate",
+      "prompt": "Evening selfie of a young woman in a living room lit by a warm floor lamp, the face is evenly lit and clearly visible, eyes open, natural skin, no flash, calm expression, phone camera look, vertical 4:5, no text"
+    },
+    {
+      "name": "guide-no-1",
+      "file": "img/guide/no-1.webp",
+      "title": "Темно, лицо в тени",
+      "mode": "generate",
+      "prompt": "Underexposed selfie of a woman in a dark room, the face is mostly in shadow and barely visible, strong backlight from a window behind her, muddy colours, noisy phone photo, amateur snapshot, vertical 4:5, no text"
+    },
+    {
+      "name": "guide-no-2",
+      "file": "img/guide/no-2.webp",
+      "title": "Очки и головной убор",
+      "mode": "generate",
+      "prompt": "Shoulder-up selfie of a woman in a modest beige trench coat wearing large dark sunglasses and a wide straw hat, taken on a city street in bright daylight, the face is hidden behind the glasses and the hat brim, casual phone photo, vertical 4:5, no text"
+    },
+    {
+      "name": "guide-no-3",
+      "file": "img/guide/no-3.webp",
+      "title": "Сильный фильтр",
+      "mode": "generate",
+      "prompt": "Selfie of a woman in a plain grey knit sweater with an obvious beauty-app filter: skin smoothed to plastic with no pores, unnaturally enlarged eyes, overfilled lips, slightly warped facial proportions, flat pinkish tint over the whole frame, clearly edited look, upper-body framing, vertical 4:5, no text"
+    },
+    {
+      "name": "guide-no-4",
+      "file": "img/guide/no-4.webp",
+      "title": "Групповое фото издалека",
+      "mode": "generate",
+      "prompt": "Group photo of four friends standing far away in a park, full body shot from several meters away, faces small and not distinguishable, casual phone snapshot, flat afternoon light, vertical 4:5, no text"
+    }
+  ]
+}

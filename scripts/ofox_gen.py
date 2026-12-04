@@ -248,10 +248,13 @@ def log_call(entry: dict) -> None:
 # --------------------------------------------------------------------------- #
 # манифест
 # --------------------------------------------------------------------------- #
-def load_manifest() -> dict:
-    if not MANIFEST.exists():
-        raise SystemExit(f"Нет манифеста {MANIFEST}")
-    return json.loads(MANIFEST.read_text(encoding="utf-8"))
+def load_manifest(path: str | None = None) -> dict:
+    manifest = Path(path) if path else MANIFEST
+    if not manifest.is_absolute():
+        manifest = ROOT / manifest
+    if not manifest.exists():
+        raise SystemExit(f"Нет манифеста {manifest}")
+    return json.loads(manifest.read_text(encoding="utf-8"))
 
 
 def raw_path(name: str) -> Path:
@@ -377,9 +380,10 @@ def main() -> int:
     parser.add_argument("--model", help="переопределить модель из манифеста")
     parser.add_argument("--size", help="переопределить размер")
     parser.add_argument("--quality", help="переопределить качество")
+    parser.add_argument("--manifest", help="другой манифест (по умолчанию photo-prompts.json)")
     args = parser.parse_args()
 
-    cfg = load_manifest()
+    cfg = load_manifest(args.manifest)
     model = args.model or cfg.get("model")
     size = args.size or cfg.get("size")
     quality = args.quality or cfg.get("quality")

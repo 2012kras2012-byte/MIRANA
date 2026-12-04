@@ -36,6 +36,9 @@ MIN_W, MIN_H = 900, 1125
 MAX_KB = 250
 MAX_KB_HERO = 150
 HERO = {"img/do.webp", "img/posle.webp"}
+# превью в блоке «какие фото подойдут» — намеренно меньше
+SMALL = "img/guide/"
+SMALL_MIN = (600, 750)
 
 
 def human(n: int) -> str:
@@ -81,9 +84,10 @@ def main() -> int:
 
         problems: list[str] = []
         ratio = w / h if h else 0
+        min_w, min_h = SMALL_MIN if src.startswith(SMALL) else (MIN_W, MIN_H)
         if abs(ratio - RATIO) > RATIO_TOL:
             problems.append("пропорции не 4:5")
-        if w < MIN_W or h < MIN_H:
+        if w < min_w or h < min_h:
             problems.append(f"мелко ({w}×{h})")
         if fmt not in {"WEBP", "JPEG"}:
             problems.append(f"формат {fmt}")

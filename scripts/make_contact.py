@@ -39,7 +39,17 @@ def load_font(size: int):
 
 
 def main() -> int:
-    manifest = json.loads((ROOT / "photo-prompts.json").read_text(encoding="utf-8"))
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--manifest", default="photo-prompts.json")
+    parser.add_argument("--out", default="img/_review/contact.jpg")
+    args = parser.parse_args()
+
+    manifest_path = ROOT / args.manifest
+    out_path = ROOT / args.out
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     items = [i for i in manifest["items"] if (RAW / f"{i['name']}.png").exists()]
     if not items:
         print("Нет кадров в img/_raw — сначала сгенерируйте: python scripts/ofox_gen.py --yes")
@@ -63,9 +73,9 @@ def main() -> int:
         canvas.paste(tile, (x, y + CAPTION))
         draw.rectangle([x, y + CAPTION, x + TW - 1, y + CAPTION + TH - 1], outline=BORDER)
 
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    canvas.save(OUT, "JPEG", quality=86, optimize=True)
-    print(f"Контактный лист: {OUT}  ({canvas.width}×{canvas.height}, {len(items)} кадров)")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    canvas.save(out_path, "JPEG", quality=86, optimize=True)
+    print(f"Контактный лист: {out_path}  ({canvas.width}×{canvas.height}, {len(items)} кадров)")
     return 0
 
 
