@@ -263,37 +263,30 @@ h3{font-size:17px;font-weight:600;letter-spacing:.01em;margin:0}
   box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);
 }
 .cmp{
-  --p:62%;
   position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;
-  background:#0E0E11;touch-action:pan-y;user-select:none;
+  background:#0E0E11;user-select:none;
 }
 .cmp img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.cmp-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
-.cmp-after{filter:saturate(1.02)}
-.cmp-handle{
-  position:absolute;top:0;bottom:0;left:var(--p);width:1px;
-  background:linear-gradient(180deg,rgba(233,211,160,0),rgba(233,211,160,.95) 12%,rgba(233,211,160,.95) 88%,rgba(233,211,160,0));
-  z-index:2;pointer-events:none;
+.cmp-posle{opacity:0;transition:opacity .55s cubic-bezier(.4,0,.2,1)}
+.cmp.is-after .cmp-posle{opacity:1}
+.cmp::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:42%;pointer-events:none;z-index:2;
+  background:linear-gradient(180deg,transparent,rgba(8,8,10,.78));
 }
-.cmp-knob{
-  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
-  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
-  background:rgba(11,11,13,.55);border:1px solid rgba(233,211,160,.7);
-  backdrop-filter:blur(8px);color:var(--gold-light);font-size:11px;letter-spacing:.08em;
-  box-shadow:0 6px 20px rgba(0,0,0,.5);
+.cmp-switch{
+  position:absolute;left:12px;right:12px;bottom:12px;z-index:3;
+  display:flex;gap:6px;padding:5px;border-radius:999px;
+  background:rgba(8,8,10,.55);border:1px solid rgba(255,255,255,.14);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
 }
-.cmp-range{
-  position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:4;
-  -webkit-appearance:none;appearance:none;background:transparent;
+.cmp-btn{
+  flex:1;padding:12px 8px;border-radius:999px;font-size:10px;font-weight:600;
+  letter-spacing:.16em;text-transform:uppercase;color:#C9C2B4;
+  transition:background .25s ease,color .25s ease;
 }
-.cmp:focus-within .cmp-knob{outline:1px solid var(--gold-light);outline-offset:3px}
-.tag{
-  position:absolute;bottom:12px;z-index:3;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;
-  padding:6px 10px;border-radius:8px;color:#EDE5D4;background:rgba(8,8,10,.62);
-  border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(6px);
-}
-.tag-l{left:12px}
-.tag-r{right:12px}
+.cmp-btn.is-on{background:linear-gradient(135deg,#F0E0BE,var(--gold));color:#16130D}
+.cmp-btn:hover:not(.is-on){color:var(--gold-light)}
+.cmp-btn:focus-visible{outline:1px solid var(--gold-light);outline-offset:2px}
 .plate figcaption{
   display:flex;align-items:center;justify-content:space-between;gap:14px;
   font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2);
@@ -542,6 +535,8 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity .8s ease, transfo
   .hero-grid{grid-template-columns:1fr;gap:40px}
   .hero-copy h1{max-width:none}
   .plate{max-width:460px;margin-inline:auto;width:100%}
+  .plate figcaption{flex-direction:column;align-items:flex-start;gap:6px;font-size:9px}
+  .plate figcaption span:first-child{display:none}
   .editorial{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr 1fr;gap:32px}
   .steps{grid-template-columns:1fr}
@@ -685,17 +680,16 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity .8s ease, transfo
         <figure class="plate">
           <div class="plate-frame">
             <div class="cmp" id="cmp">
-              <img class="cmp-after" src="img/posle.webp" alt="Тот же кадр в тёплом студийном свете — результат MIRANA" fetchpriority="high">
-              <div class="cmp-before"><img src="img/do.webp" alt="Обычное фото с телефона — исходник" fetchpriority="high"></div>
-              <span class="tag tag-l">фото с телефона</span>
-              <span class="tag tag-r">образ</span>
-              <div class="cmp-handle"><div class="cmp-knob" aria-hidden="true">↔</div></div>
-              <input class="cmp-range" id="cmpRange" type="range" min="0" max="100" value="62"
-                     aria-label="Сравнение: слева исходное фото, справа готовый образ" step="1">
+              <img src="img/do.webp" alt="Фото с телефона: женщина у стены в тусклом свете" fetchpriority="high">
+              <img class="cmp-posle" src="img/posle.webp" alt="Тот же человек в студийном образе: тёплый свет, кашемир" fetchpriority="high">
+              <div class="cmp-switch" role="group" aria-label="Сравнение до и после">
+                <button type="button" class="cmp-btn is-on" data-side="do" aria-pressed="true">До · телефон</button>
+                <button type="button" class="cmp-btn" data-side="posle" aria-pressed="false">После · образ</button>
+              </div>
             </div>
           </div>
           <figcaption>
-            <span>Потяните ползунок</span>
+            <span>Переключите «До» и «После»</span>
             <span>Один и тот же человек</span>
           </figcaption>
         </figure>
@@ -1265,13 +1259,19 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity .8s ease, transfo
 
   /* ---------- «до / после» ---------- */
   var cmp = document.getElementById("cmp");
-  var range = document.getElementById("cmpRange");
-  if (cmp && range) {
-    var sync = function () {
-      cmp.style.setProperty("--p", range.value + "%");
-    };
-    range.addEventListener("input", sync);
-    sync();
+  if (cmp) {
+    var cmpBtns = cmp.querySelectorAll(".cmp-btn");
+    cmpBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var after = btn.getAttribute("data-side") === "posle";
+        cmp.classList.toggle("is-after", after);
+        cmpBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-on", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+      });
+    });
   }
 
   /* ---------- фильтр образов ---------- */

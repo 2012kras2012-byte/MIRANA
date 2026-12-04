@@ -1,0 +1,128 @@
+{
+  "model": "openai/gpt-image-2.6-flare",
+  "size": "1024x1280",
+  "quality": "high",
+  "note": "size 1024x1280 — ровно 4:5, как в вёрстке. Одна запись = один вызов API.",
+  "items": [
+    {
+      "name": "do",
+      "file": "img/do.webp",
+      "title": "До · фото с телефона",
+      "mode": "generate",
+      "prompt": "Casual phone selfie of a woman, 34, dark blonde shoulder-length hair, light freckles, no makeup, standing against a plain grey wall in a dim room, flat overhead light, slightly washed out, mild sensor noise, phone wide-angle lens, unflattering angle, ordinary amateur photo, vertical 4:5, no text"
+    },
+    {
+      "name": "posle",
+      "file": "img/posle.webp",
+      "title": "После · студийный образ",
+      "mode": "edit",
+      "source": "do",
+      "prompt": "Same woman, same pose, same face: turn this into a warm studio portrait. Soft warm key light from the left, cream linen backdrop, hair softly styled, subtle natural makeup, beige cashmere knit, calm confident expression, editorial photograph, 85mm f/2, subtle film grain, vertical 4:5, no text"
+    },
+    {
+      "name": "len-i-shtory",
+      "file": "img/len-i-shtory.webp",
+      "title": "Лён и белые шторы",
+      "mode": "generate",
+      "prompt": "Warm morning light through sheer white linen curtains, mother (34, dark blonde shoulder-length hair, light freckles, beige knit) sitting on a bed with her five-year-old daughter in a linen dress, crumpled ivory linen around them, soft backlight and gentle haze, tender calm moment, faces in the upper part of the frame, muted cream and warm beige palette, editorial family photograph, 85mm f/2, subtle film grain, vertical 4:5, no text"
+    },
+    {
+      "name": "semejnyj-portret",
+      "file": "img/semejnyj-portret.webp",
+      "title": "Семейный портрет",
+      "mode": "generate",
+      "prompt": "Studio family portrait of three standing close together against a warm dark ochre backdrop: mother in cream knit, father in charcoal sweater, five-year-old daughter between them, single soft key light from upper left, gentle falloff into shadow, calm direct gaze, classic painterly composition, editorial family photograph, 85mm f/2.8, subtle film grain, vertical 4:5, no text"
+    },
+    {
+      "name": "kashmir",
+      "file": "img/kashmir.webp",
+      "title": "Семья в кашемире",
+      "mode": "generate",
+      "prompt": "Family of three in soft camel and oatmeal cashmere, warm beige seamless studio background, large window light from the right, relaxed embrace, father holding his daughter slightly lifted, muted warm palette, soft natural shadows, editorial fashion feel, 85mm f/2, film grain, vertical 4:5, no text"
+    },
+    {
+      "name": "fotobudka",
+      "file": "img/fotobudka.webp",
+      "title": "Фотобудка с ребёнком",
+      "mode": "generate",
+      "prompt": "Single photo booth frame with a white paper border, mother and five-year-old daughter laughing with wide open smiles, direct on-camera flash, slightly overexposed highlights, warm black-and-white with a beige tint, playful candid moment, tiny motion blur, vintage photobooth look, vertical 4:5, no text"
+    },
+    {
+      "name": "osennij-park",
+      "file": "img/osennij-park.webp",
+      "title": "Осенний парк",
+      "mode": "generate",
+      "prompt": "Autumn park family walk: mother, father and five-year-old daughter in warm wool coats on a path covered with golden birch leaves, low warm sunlight backlighting their hair, shallow depth of field with bokeh of amber foliage, cinematic amber grade, natural candid moment, 85mm f/2, vertical 4:5, no text"
+    },
+    {
+      "name": "maminy-obyatiya",
+      "file": "img/maminy-obyatiya.webp",
+      "title": "Мамины объятия",
+      "mode": "generate",
+      "prompt": "Mother hugging her five-year-old daughter close, foreheads touching, eyes closed, warm low window light in a dim room, emotional intimate moment, deep soft shadows, desaturated warm palette, skin texture visible, 85mm f/2, film grain, vertical 4:5, no text"
+    },
+    {
+      "name": "piony",
+      "file": "img/piony.webp",
+      "title": "Пионы и кружево",
+      "mode": "generate",
+      "prompt": "Mother and daughter with blush peonies, powder pink palette, delicate lace details on the daughter's dress, diffused daylight, flowers in the foreground out of focus, tender expression, soft pastel shadows, editorial still-life mood in a portrait, 85mm f/2, film grain, vertical 4:5, no text"
+    },
+    {
+      "name": "utro",
+      "file": "img/utro.webp",
+      "title": "Утро в спальне",
+      "mode": "generate",
+      "prompt": "Young mother alone in a sunlit bedroom, white linen shirt, hair loose, sitting on the edge of the bed with a ceramic cup, soft morning light through curtains, quiet contemplative mood, lifestyle editorial, muted warm palette, 50mm f/1.8, film grain, vertical 4:5, no text"
+    },
+    {
+      "name": "papina-opora",
+      "file": "img/papina-opora.webp",
+      "title": "Папина опора",
+      "mode": "generate",
+      "prompt": "Father (37, short dark hair, light stubble, charcoal sweater) standing with his five-year-old daughter in front of a large window in a dark green-brown room, strong rim light on their hair, father's hand on her shoulder, protective calm mood, deep shadows, graphic composition, 85mm f/2, vertical 4:5, no text"
+    },
+    {
+      "name": "plechom-k-plechu",
+      "file": "img/plechom-k-plechu.webp",
+      "title": "Плечом к плечу",
+      "mode": "generate",
+      "prompt": "Father and daughter standing shoulder to shoulder against a cool grey-blue wall, hard directional light creating one crisp shadow, minimal styling, quiet dignity, near-monochrome frame with warm skin tones, editorial portrait, 85mm f/2.8, film grain, vertical 4:5, no text"
+    },
+    {
+      "name": "zimnij",
+      "file": "img/zimnij.webp",
+      "title": "Зимний свет",
+      "mode": "generate",
+      "prompt": "Family of three in icy blue winter light by a snow-covered window, warm wool coats and knit hats, cold blue ambience against warm skin tones, frost on the glass, visible breath, quiet winter mood, cinematic teal-and-amber grade, 50mm f/2, vertical 4:5, no text"
+    },
+    {
+      "name": "novogodnij",
+      "file": "img/novogodnij.webp",
+      "title": "Новогодний вечер",
+      "mode": "generate",
+      "prompt": "Family of three by a Christmas tree at night, warm golden bokeh from string lights, mother in a deep green velvet dress, father in a dark suit, daughter in a party dress, intimate warm light on faces, dark room, festive but restrained, 85mm f/1.8, vertical 4:5, no text"
+    },
+    {
+      "name": "noch-u-okna",
+      "file": "img/noch-u-okna.webp",
+      "title": "Ночь у окна",
+      "mode": "generate",
+      "prompt": "Woman in her forties standing by a dark window at night, warm lamp light on one side of her face, city lights as soft bokeh outside, dark velvet dress, contemplative expression, chiaroscuro lighting, 85mm f/1.8, film grain, vertical 4:5, no text"
+    },
+    {
+      "name": "klassicheskij",
+      "file": "img/klassicheskij.webp",
+      "title": "Классический портрет",
+      "mode": "generate",
+      "prompt": "Classic studio portrait of a woman, Rembrandt lighting with a soft triangle on the cheek, dark olive-brown backdrop, black dress, pearl earrings, calm confident gaze, fine art portrait, visible skin texture, 85mm f/4, vertical 4:5, no text"
+    },
+    {
+      "name": "yuvelirnyj",
+      "file": "img/yuvelirnyj.webp",
+      "title": "Ювелирный портрет",
+      "mode": "generate",
+      "prompt": "Jewelry editorial portrait: woman against black velvet, single narrow beam of warm light, gold earrings catching the light, deep shadows, half of the face in darkness, luxury restrained mood, 100mm macro, vertical 4:5, no text"
+    }
+  ]
+}

@@ -9,20 +9,29 @@
 mirana-landing/
 ├── index.html            — вся страница: разметка, стили, скрипты в одном файле
 ├── img/                  — изображения образов (webp, 4:5)
-│   ├── do.webp           — «до» для ползунка сравнения
-│   ├── posle.webp        — «после» для ползунка сравнения
+│   ├── do.webp           — «до» для переключателя сравнения
+│   ├── posle.webp        — «после» для переключателя сравнения
 │   └── …15 образов…      — len-i-shtory, kashmir, fotobudka, …
 ├── amvera.yml            — конфигурация Amvera: Static Web, html
 ├── robots.txt            — индексация
 ├── .nojekyll             — GitHub Pages не прогоняет файлы через Jekyll
 ├── .gitignore
 ├── DEPLOY.md             — пошагово: GitHub Pages + Amvera, домены, проверки
+├── PHOTO-PROMPTS.md      — промты для всех 17 фото, каст, чек-лист, кто снимет
+├── photo-prompts.json    — те же промты машинно: вход для генератора
 ├── scripts/
 │   ├── gen_images.py     — генератор плейсхолдеров (Pillow + numpy)
+│   ├── ofox_gen.py       — генерация кадров через Ofox: 1 образ = 1 вызов
+│   ├── promote.py        — перенос проверенных кадров на сайт (4:5, WebP)
+│   ├── check_images.py   — проверка готовых фото: 4:5, вес, формат, имена
 │   └── set-domain.ps1    — подстановка боевого домена в canonical/og/JSON-LD
 ├── preview-desktop.jpg   — как выглядит на 1440 px
 └── preview-mobile.jpg    — как выглядит на 390 px
 ```
+
+**Фотографии:** готовые промты под каждый образ — [PHOTO-PROMPTS.md](PHOTO-PROMPTS.md).
+После замены картинок запустите `python scripts/check_images.py`: он сверит
+пропорции 4:5, вес, формат и имена файлов.
 
 **Публикация:** подробная инструкция — [DEPLOY.md](DEPLOY.md). Коротко:
 репозиторий на GitHub → Settings → Pages (`main`, `/root`), то же приложение
