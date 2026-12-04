@@ -38,6 +38,10 @@ CHIPS_START = "<!-- CATALOG:CHIPS:START -->"
 CHIPS_END = "<!-- CATALOG:CHIPS:END -->"
 SUB_START = "<!-- CATALOG:SUB:START -->"
 SUB_END = "<!-- CATALOG:SUB:END -->"
+CATS_START = "<!-- CATALOG:CATS:START -->"
+CATS_END = "<!-- CATALOG:CATS:END -->"
+
+ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
 GALLERY_START = "<!-- CATALOG:GALLERY:START -->"
 GALLERY_END = "<!-- CATALOG:GALLERY:END -->"
 
@@ -155,6 +159,36 @@ def render_tiles(data: dict) -> str:
     return "\n\n".join(blocks)
 
 
+def render_cats(data: dict) -> str:
+    items = active_items(data)
+    cells = []
+    used = 0
+    for index, category in enumerate(data.get("categories", [])):
+        count = sum(1 for i in items if i["category"] == category["id"])
+        if not count:
+            continue
+        number = ROMAN[used] if used < len(ROMAN) else str(used + 1)
+        used += 1
+        desc = category.get("desc", "")
+        tail = f" · {desc}" if desc else ""
+        cells.append(
+            f'        <button class="card-cell" type="button" data-filter="{category["id"]}">\n'
+            f'          <span class="n">{number}</span>\n'
+            f'          <h3>{category["title"]}</h3>\n'
+            f'          <p>{count} {count_word(count)}{tail}</p>\n'
+            f'        </button>'
+        )
+    if not cells:
+        return '<div class="cards-2" data-count="0"></div>'
+    layout = "1fr" if used == 1 else "1fr 1fr"
+    return (
+        f'      <div class="cards-2 reveal" data-count="{used}" '
+        f'style="margin-top:34px;grid-template-columns:{layout}">\n'
+        + "\n".join(cells)
+        + "\n      </div>"
+    )
+
+
 def render_sub(data: dict) -> str:
     items = active_items(data)
     cats = []
@@ -180,6 +214,7 @@ def build(data: dict | None = None) -> int:
         (CHIPS_START, CHIPS_END, "\n" + render_chips(data) + "\n        "),
         (GALLERY_START, GALLERY_END, "\n        " + render_tiles(data) + "\n\n        "),
         (SUB_START, SUB_END, render_sub(data)),
+        (CATS_START, CATS_END, "\n" + render_cats(data) + "\n      "),
     ):
         if start not in html or end not in html:
             print(f"× В index.html нет маркеров {start} / {end}")

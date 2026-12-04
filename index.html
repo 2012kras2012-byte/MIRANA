@@ -368,8 +368,13 @@ h3{font-size:17px;font-weight:600;letter-spacing:.01em;margin:0}
 
 /* ---------- образы: список ---------- */
 .cards-2{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.cards-2[data-count="1"]{grid-template-columns:1fr}
+.cards-2[data-count="0"]{display:none}
 .card-cell{background:var(--bg);padding:clamp(22px,3vw,34px);transition:background .3s ease}
 .card-cell:hover{background:#0F0F13}
+button.card-cell{width:100%;text-align:left;border:0;font:inherit;color:inherit;cursor:pointer}
+button.card-cell:hover .n{color:var(--gold-light)}
+button.card-cell:focus-visible{outline:1px solid var(--gold-light);outline-offset:-4px}
 .card-cell .n{font-family:var(--serif);font-size:11px;letter-spacing:.16em;color:var(--gold);display:block;margin-bottom:14px}
 .card-cell h3{font-size:16px;margin-bottom:8px;color:#EFE9DD}
 .card-cell p{margin:0;font-size:12.5px;line-height:1.65;color:var(--muted)}
@@ -972,15 +977,14 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity .8s ease, transfo
 
       <div class="editorial">
         <div class="reveal">
-          <h2 class="display" style="margin-bottom:24px">Когда фотосессию <em>сложно устроить</em></h2>
-          <p>Папа в командировке, бабушка в другом городе, ребёнок не хочет сидеть смирно,
-            а фотограф расписан на месяц вперёд. Знакомая история: чтобы получить один общий
-            кадр, нужно собрать всех в одном месте в одно время — и желательно в хорошем настроении.</p>
-          <p>Mirana решает это иначе: присылаете своё обычное фото с телефона, а общий
-            кадр собирается уже у нас. <b>Вы вместе — в мягком студийном свете</b>, в кашемире
-            на светлом фоне, в осеннем парке или в фотобудке с четырьмя смешными кадрами.</p>
-          <p>Такой снимок не стыдно распечатать в рамку, поставить на рабочий стол или
-            отправить в семейный чат — и никто не спросит, когда вы успели в студию.</p>
+          <h2 class="display" style="margin-bottom:24px">Когда до студии <em>далеко</em></h2>
+          <p>Записаться за месяц, найти наряд, добраться через город, полдня ждать обработку —
+            и всё равно найти в кадре три недостатка. Знакомая история: фотосессия давно
+            висит в списке «надо бы», но собираться каждый раз некогда.</p>
+          <p>Mirana решает это иначе: выбираете образ в каталоге, присылаете одно обычное
+            селфи — и через полминуты получаете готовый портрет. <b>В образе, но с вашим лицом.</b></p>
+          <p>Такой кадр не стыдно распечатать в рамку, поставить на аватарку или отправить
+            в семейный чат — и никто не спросит, когда вы успели в студию.</p>
         </div>
 
         <figure class="pullquote reveal">
@@ -1000,35 +1004,19 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity .8s ease, transfo
         <span class="sec-name">Коллекция</span>
         <span class="sec-line"></span>
       </div>
-      <h2 class="display sec-title reveal">Какие семейные образы <em>бывают</em></h2>
-      <p class="sec-sub reveal">Четыре сценария — выбирайте тот, который собирается проще всего.</p>
+      <h2 class="display sec-title reveal">Что <em>в каталоге</em></h2>
+      <p class="sec-sub reveal">Наборы пополняются каждую неделю: новые образы сразу появляются
+        и на сайте, и в боте. Нажмите на категорию — покажу только её.</p>
 
-      <div class="cards-2 reveal" style="margin-top:34px">
-        <div class="card-cell">
+      <!-- CATALOG:CATS:START -->
+      <div class="cards-2 reveal" data-count="1" style="margin-top:34px;grid-template-columns:1fr">
+        <button class="card-cell" type="button" data-filter="newyear">
           <span class="n">I</span>
-          <h3>Мама и ребёнок</h3>
-          <p>Нежные объятия, фотобудка с четырьмя кадрами, кадр в пионах, утро в спальне.
-            Самый частый и самый домашний сценарий.</p>
-        </div>
-        <div class="card-cell">
-          <span class="n">II</span>
-          <h3>Папа и ребёнок</h3>
-          <p>«Папина опора», «плечом к плечу», портрет в тёмном свете окна.
-            Меньше улыбок, больше характера.</p>
-        </div>
-        <div class="card-cell">
-          <span class="n">III</span>
-          <h3>Вся семья</h3>
-          <p>Трое в обнимку, семья в кашемире, осенний парк, новогодний вечер.
-            Нужно по одному фото каждого, кто будет в кадре.</p>
-        </div>
-        <div class="card-cell">
-          <span class="n">IV</span>
-          <h3>Взрослые дети и родители</h3>
-          <p>Портрет с мамой или папой, если вы давно не фотографировались вместе.
-            Тот самый кадр, который «надо бы сделать».</p>
-        </div>
+          <h3>Зимний свет</h3>
+          <p>26 образов · Ёлка, гирлянды, снег, бархат и красный — праздничная коллекция.</p>
+        </button>
       </div>
+      <!-- CATALOG:CATS:END -->
     </div>
   </section>
 
@@ -1441,6 +1429,20 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity .8s ease, transfo
     });
   });
 
+  /* ---------- карточки категорий → фильтр галереи ---------- */
+  document.querySelectorAll(".card-cell[data-filter]").forEach(function (card) {
+    card.addEventListener("click", function () {
+      var target = card.getAttribute("data-filter");
+      var chip = document.querySelector('#chips .chip[data-cat="' + target + '"]');
+      if (chip) chip.click();
+      var section = document.getElementById("obrasy");
+      if (section) {
+        var top = section.getBoundingClientRect().top + window.scrollY - 84;
+        window.scrollTo({ top: top, behavior: reduced ? "auto" : "smooth" });
+      }
+    });
+  });
+
   /* ---------- появление при скролле ---------- */
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var items = document.querySelectorAll(".reveal");
@@ -1515,7 +1517,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity .8s ease, transfo
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Сколько человек может быть в кадре?",
-          "acceptedAnswer": { "@type": "Answer", "text": "В семейных образах обычно двое или трое: мама и ребёнок, папа и ребёнок, родители с ребёнком. Сколько фото нужно для конкретного образа, бот подскажет перед запуском." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "В каталоге есть образы для одного человека и для двоих-троих: мама и ребёнок, папа и ребёнок, вся семья. Сколько фото нужно для конкретного образа, бот подскажет перед запуском." } },
         { "@type": "Question", "name": "Нужно ли фото каждого члена семьи?",
           "acceptedAnswer": { "@type": "Answer", "text": "Да. Чтобы человек был похож на себя, нужно его собственное фото. Бот подскажет, чьё фото загрузить на каждом шаге." } },
         { "@type": "Question", "name": "Можно ли загрузить фото ребёнка?",
