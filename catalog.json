@@ -92,7 +92,7 @@
       "desc": "Двое · четыре кадра в полосе",
       "category": "mama",
       "file": "img/fotobudka.webp",
-      "new": true,
+      "new": false,
       "active": false,
       "uses": 0,
       "created": "2026-12-04"
@@ -152,7 +152,7 @@
       "desc": "Двое · тёмный фон, свет окна",
       "category": "papa",
       "file": "img/papina-opora.webp",
-      "new": true,
+      "new": false,
       "active": false,
       "uses": 0,
       "created": "2026-12-04"
@@ -164,7 +164,7 @@
       "desc": "Двое · графичный свет, холодный фон",
       "category": "papa",
       "file": "img/plechom-k-plechu.webp",
-      "new": true,
+      "new": false,
       "active": false,
       "uses": 0,
       "created": "2026-12-04"
@@ -188,7 +188,7 @@
       "desc": "Трое · ёлочные огни в расфокусе",
       "category": "semya",
       "file": "img/novogodnij.webp",
-      "new": true,
+      "new": false,
       "active": false,
       "uses": 0,
       "created": "2026-12-04"
@@ -512,7 +512,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/krasnyj-bant.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -524,7 +524,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/novogodnij-blesk.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -536,7 +536,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/yabloki-na-snegu.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -548,10 +548,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/smeh-s-dedom-morozom.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 43,
@@ -560,10 +560,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/u-elki-s-bantom.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 44,
@@ -572,10 +572,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/kakao-u-kamina.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 45,
@@ -584,10 +584,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/yunyj-volshebnik.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 46,
@@ -596,10 +596,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/sova-i-svechi.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 47,
@@ -608,10 +608,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/uchitel-i-uchenik.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 48,
@@ -620,10 +620,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/devochka-i-ded-moroz.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 49,
@@ -632,10 +632,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/severnyj-olen.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 50,
@@ -644,10 +644,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/krasnaya-shapka.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 51,
@@ -656,10 +656,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/malysh-s-dedom-morozom.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 52,
@@ -668,10 +668,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/pismo-dedu-morozu.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 53,
@@ -680,10 +680,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/pod-elkoj-s-dedom.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 54,
@@ -692,10 +692,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/schelkunchik-i-malchik.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 55,
@@ -704,10 +704,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/schelkunchik-i-devochka.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 56,
@@ -716,10 +716,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/devochka-s-yagnenkom.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 57,
@@ -728,10 +728,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/god-2027.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 58,
@@ -740,10 +740,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/koza-i-devochka.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 59,
@@ -752,10 +752,10 @@
       "desc": "",
       "category": "deti",
       "file": "img/loshad-i-sani.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 60,
@@ -764,10 +764,10 @@
       "desc": "",
       "category": "novyj-god",
       "file": "img/loshad-i-grinch.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 61,
@@ -776,10 +776,10 @@
       "desc": "",
       "category": "novyj-god",
       "file": "img/koza-i-krasnoe-plate.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 62,
@@ -788,10 +788,10 @@
       "desc": "",
       "category": "novyj-god",
       "file": "img/olen-nad-golovoj.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 63,
@@ -800,10 +800,10 @@
       "desc": "",
       "category": "novyj-god",
       "file": "img/kokoshnik-i-koza.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 64,
@@ -812,10 +812,10 @@
       "desc": "",
       "category": "novyj-god",
       "file": "img/yagnenok-v-dveryah.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 65,
@@ -824,10 +824,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/elka-v-gorode.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 66,
@@ -836,10 +836,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/plate-elka.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 67,
@@ -848,10 +848,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/grinch-i-podarki.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 68,
@@ -860,10 +860,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/otrazhenie-v-share.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 69,
@@ -872,10 +872,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/obyatiya-s-grinchem.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 70,
@@ -884,10 +884,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/grinch-i-bokal.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 71,
@@ -896,10 +896,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/tron-deda-moroza.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 72,
@@ -908,10 +908,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/pryanichnoe-plate.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 73,
@@ -920,10 +920,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/sneg-i-zheltoe.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 74,
@@ -932,10 +932,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/krasnoe-plate-u-kamina.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 75,
@@ -944,10 +944,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/na-elke-v-zolote.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 76,
@@ -956,10 +956,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/balerina-i-snegovik.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 77,
@@ -968,10 +968,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/krasnaya-shapka-i-kukla.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 78,
@@ -980,10 +980,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/kokoshnik-u-elki.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 79,
@@ -992,10 +992,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/grinch-i-bengalskie-ogni.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 80,
@@ -1004,10 +1004,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/syurpriz-s-dedom.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 81,
@@ -1016,10 +1016,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/poceluj-s-dedom-morozom.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 82,
@@ -1028,10 +1028,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/bant-podarok.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 83,
@@ -1040,10 +1040,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/bant-i-girlyandy.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 84,
@@ -1052,10 +1052,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/ded-moroz-i-sputnica.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     },
     {
       "id": 85,
@@ -1064,10 +1064,10 @@
       "desc": "",
       "category": "elka",
       "file": "img/grinch-i-poceluj.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-05"
     }
   ]
 }

@@ -93,8 +93,15 @@ def count_word(n: int) -> str:
 
 def active_items(data: dict) -> list[dict]:
     items = [i for i in data["items"] if i.get("active", True)]
-    # свежие образы — первыми, внутри группы порядок добавления
-    return sorted(items, key=lambda i: (0 if i.get("new") else 1, i.get("order", i["id"]), i["id"]))
+
+    def day(item: dict) -> int:
+        try:
+            return date.fromisoformat(item.get("created", "")).toordinal()
+        except ValueError:
+            return 0
+
+    # свежая дата — выше; внутри одного дня сохраняем порядок добавления
+    return sorted(items, key=lambda i: (-day(i), i.get("order", i["id"]), i["id"]))
 
 
 def category_title(data: dict, cat_id: str) -> str:
