@@ -215,7 +215,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/zimnyaya-skazka.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -227,7 +227,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/novogodnij-shar.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -239,7 +239,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/novogodnyaya-noch.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -251,7 +251,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/uyutnyj-vecher.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -263,7 +263,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/krasnyj-telefon.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -275,7 +275,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/krasnaya-mashina.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -287,7 +287,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/obraz-2027.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -299,7 +299,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/s-novym-godom.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -311,7 +311,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/krasnoe-chernoe.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -323,7 +323,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/rozovyj-prazdnik.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -335,7 +335,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/novogodnie-sergi.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -347,7 +347,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/krasnyj-kokoshnik.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -359,7 +359,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/bant-poyas.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -371,7 +371,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/v-novogodnem-share.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -383,7 +383,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/shikarnyj-bant.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -395,7 +395,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/v-share.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -407,7 +407,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/varezhki.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -419,7 +419,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/plate-serebro.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -431,7 +431,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/studiya-sviter.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -443,7 +443,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/kokoshnik.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -455,7 +455,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/vkusnyj-ledenec.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -467,7 +467,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/ledenec.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
@@ -479,7 +479,7 @@
       "desc": "",
       "category": "newyear",
       "file": "img/v-share-ii.webp",
-      "new": true,
+      "new": false,
       "active": true,
       "uses": 0,
       "created": "2026-12-04"
