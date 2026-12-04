@@ -19,3 +19,4 @@ _*.png
 .secrets/
 img/_raw/
 img/_review/
+img/_src/
