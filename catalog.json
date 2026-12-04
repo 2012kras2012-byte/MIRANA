@@ -1,0 +1,29 @@
+{
+  "updated": "2026-12-04",
+  "note": "Единый каталог образов. Сайт собирает из него галерею, бот — галерею в Mini App и шаблоны для генерации. Правится скриптом scripts/catalog.py или руками.",
+  "categories": [
+    { "id": "semya", "title": "Вся семья" },
+    { "id": "mama", "title": "Мама и ребёнок" },
+    { "id": "papa", "title": "Папа и ребёнок" },
+    { "id": "vzroslye", "title": "С родителями" },
+    { "id": "newyear", "title": "Зимний свет" },
+    { "id": "portrait", "title": "Портрет" }
+  ],
+  "items": [
+    { "id": 1,  "slug": "len-i-shtory",     "title": "Лён и белые шторы",     "desc": "Двое · мягкий утренний свет",        "category": "mama",     "file": "img/len-i-shtory.webp",     "new": false, "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 2,  "slug": "semejnyj-portret", "title": "Семейный портрет",      "desc": "Трое · классика на тёплом фоне",     "category": "semya",    "file": "img/semejnyj-portret.webp", "new": false, "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 3,  "slug": "kashmir",          "title": "Семья в кашемире",      "desc": "Трое · бежевый кашемир, свет справа", "category": "semya",    "file": "img/kashmir.webp",          "new": false, "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 4,  "slug": "fotobudka",        "title": "Фотобудка с ребёнком",  "desc": "Двое · четыре кадра в полосе",       "category": "mama",     "file": "img/fotobudka.webp",        "new": true,  "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 5,  "slug": "osennij-park",     "title": "Осенний парк",          "desc": "Трое · золотая листва, тёплый воздух", "category": "semya",   "file": "img/osennij-park.webp",     "new": false, "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 6,  "slug": "maminy-obyatiya",  "title": "Мамины объятия",        "desc": "Двое · нежный свет у окна",          "category": "mama",     "file": "img/maminy-obyatiya.webp",  "new": false, "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 7,  "slug": "piony",            "title": "Пионы и кружево",       "desc": "Двое · пудровые оттенки, цветы",     "category": "mama",     "file": "img/piony.webp",            "new": false, "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 8,  "slug": "utro",             "title": "Утро в спальне",        "desc": "Один · свет из окна, лёгкая дымка",  "category": "mama",     "file": "img/utro.webp",             "new": false, "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 9,  "slug": "papina-opora",     "title": "Папина опора",          "desc": "Двое · тёмный фон, свет окна",       "category": "papa",     "file": "img/papina-opora.webp",     "new": true,  "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 10, "slug": "plechom-k-plechu", "title": "Плечом к плечу",        "desc": "Двое · графичный свет, холодный фон", "category": "papa",    "file": "img/plechom-k-plechu.webp", "new": true,  "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 11, "slug": "zimnij",           "title": "Зимний свет",           "desc": "Трое · снежный воздух, синий час",   "category": "semya",    "file": "img/zimnij.webp",           "new": false, "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 12, "slug": "novogodnij",       "title": "Новогодний вечер",      "desc": "Трое · ёлочные огни в расфокусе",    "category": "semya",    "file": "img/novogodnij.webp",       "new": true,  "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 13, "slug": "noch-u-okna",      "title": "Ночь у окна",           "desc": "Один · тёплый свет в тёмной комнате", "category": "vzroslye", "file": "img/noch-u-okna.webp",      "new": false, "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 14, "slug": "klassicheskij",    "title": "Классический портрет",  "desc": "Один · портретный свет, музейный фон", "category": "vzroslye", "file": "img/klassicheskij.webp",   "new": false, "active": true, "uses": 0, "created": "2026-12-04" },
+    { "id": 15, "slug": "yuvelirnyj",       "title": "Ювелирный портрет",     "desc": "Один · золото, тёмный бархат",        "category": "vzroslye", "file": "img/yuvelirnyj.webp",       "new": false, "active": true, "uses": 0, "created": "2026-12-04" }
+  ]
+}
