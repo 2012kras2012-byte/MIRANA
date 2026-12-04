@@ -205,7 +205,8 @@ def cmd_check(token: str | None, repo: str | None) -> int:
 
 
 def cmd_publish(token: str | None, repo: str | None, message: str,
-                dry_run: bool, enable_pages: bool) -> int:
+                dry_run: bool, enable_pages: bool, delete: list[str] | None = None) -> int:
+    delete = delete or []
     if not repo:
         print("× Не указан репозиторий (.secrets/github.repo или --repo owner/repo)")
         return 2
@@ -251,13 +252,15 @@ def cmd_publish(token: str | None, repo: str | None, message: str,
     if len(changed) > 25:
         print(f"  … и ещё {len(changed) - 25}")
 
-    if not changed:
+    if not changed and not delete:
         print("\nВсё уже опубликовано — изменений нет.")
         if token:
             return ensure_pages(token, repo, branch)
         return 0
 
     if dry_run:
+        for rel in delete:
+            print(f"  − удалить {rel}")
         print("\n--dry-run: ничего не отправлено.")
         return 0
 
@@ -273,6 +276,10 @@ def cmd_publish(token: str | None, repo: str | None, message: str,
             return 1
         tree_nodes.append({"path": rel, "mode": "100644", "type": "blob", "sha": blob["sha"]})
         print(f"  → {rel}")
+
+    for rel in delete:
+        tree_nodes.append({"path": rel, "mode": "100644", "type": "blob", "sha": None})
+        print(f"  − {rel}")
 
     # 2. дерево
     tree_payload: dict = {"tree": tree_nodes}
@@ -342,6 +349,8 @@ def main() -> int:
     parser.add_argument("--pages", action="store_true", help="включить Pages через API")
     parser.add_argument("--repo", help="owner/repo")
     parser.add_argument("--token", help="токен (лучше файлом)")
+    parser.add_argument("--delete", nargs="*", default=[],
+                        help="пути файлов, которые удалить из репозитория")
     args = parser.parse_args()
 
     token = resolve_token(args.token)
@@ -349,7 +358,7 @@ def main() -> int:
 
     if args.check:
         return cmd_check(token, repo)
-    return cmd_publish(token, repo, args.message, args.dry_run, args.pages)
+    return cmd_publish(token, repo, args.message, args.dry_run, args.pages, args.delete)
 
 
 if __name__ == "__main__":
