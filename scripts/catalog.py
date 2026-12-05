@@ -225,8 +225,8 @@ def build(data: dict | None = None) -> int:
         (CATS_START, CATS_END, "\n" + render_cats(data) + "\n      "),
     ):
         if start not in html or end not in html:
-            print(f"× В index.html нет маркеров {start} / {end}")
-            return 1
+            # блок могли убрать из вёрстки — это не ошибка
+            continue
         head, rest = html.split(start, 1)
         _, tail = rest.split(end, 1)
         html = f"{head}{start}{body}{end}{tail}"
