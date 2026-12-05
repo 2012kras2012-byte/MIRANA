@@ -163,8 +163,6 @@ def render_tiles(data: dict) -> str:
         meta_desc = f'\n            <span class="tile-desc">{desc}</span>' if desc else ""
         name = item["file"].split("/")[-1]
         small = f'img/sm/{name}'
-        people = int(item.get("people", 1) or 1)
-        people_word = "человек" if people == 1 else "человека"
         blocks.append(
             f'        <a class="tile" href="{bot_link(item)}" data-cat="{item["category"]}">\n'
             f'          <img src="{item["file"]}" srcset="{small} 450w, {item["file"]} 900w"\n'
@@ -172,7 +170,6 @@ def render_tiles(data: dict) -> str:
             f'               alt="{alt}" loading="lazy" decoding="async" '
             f'width="{OUT_W}" height="{OUT_H}">\n'
             f'{badge}'
-            f'          <span class="tile-people">{people} {people_word}</span>\n'
             f'          <span class="tile-idx">{index:02d}</span>\n'
             f'          <span class="tile-meta">\n'
             f'            <span class="tile-title">{item["title"]}</span>{meta_desc}\n'
