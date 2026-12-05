@@ -1334,6 +1334,21 @@
       "uses": 0,
       "created": "2026-12-05",
       "order": 104
+    },
+    {
+      "id": 105,
+      "slug": "semya-troe",
+      "title": "Семья из трёх",
+      "desc": "",
+      "category": "semya",
+      "file": "img/semya-troe.webp",
+      "new": true,
+      "active": true,
+      "no_start": true,
+      "people": 3,
+      "uses": 0,
+      "created": "2026-12-05",
+      "order": 0
     }
   ]
 }
