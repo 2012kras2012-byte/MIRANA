@@ -1021,6 +1021,32 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 }
 
 .lb-hint{margin:0;font-size:12.5px;line-height:1.5;color:#C9A86A}
+
+/* --- v8: цена по числу людей --- */
+.people-price{
+  margin-top:26px;padding:clamp(18px,2.6vw,26px);
+  border:1px solid var(--paper-line);border-radius:18px;
+  background:rgba(255,255,255,.55);
+}
+.pp-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;margin-bottom:16px}
+.pp-title{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#6C6252;font-weight:600}
+.pp-note{font-size:12px;color:#7A7160}
+.pp-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--paper-line);border-radius:12px;overflow:hidden}
+.pp-list li{
+  background:#F7F2E9;padding:14px 16px;display:flex;flex-direction:column;gap:2px;
+}
+.pp-list b{font-family:var(--serif);font-size:26px;line-height:1;color:#191510;font-weight:500}
+.pp-who{font-size:11px;color:#7A7160}
+.pp-sum{margin-top:6px;font-family:var(--serif);font-size:19px;color:#8A6A33}
+.pp-foot{margin:14px 0 0;font-size:12px;line-height:1.55;color:#5E5546}
+@media (max-width:720px){
+  .pp-list{grid-template-columns:repeat(2,1fr)}
+  .pp-list b{font-size:23px}
+}
+
+/* --- v8: цифры в антикве — табличные, а не старостильные --- */
+body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.pkg-price,.pkg-tokens,.pp-sum,.pp-list b,.hero-points b,.faq-a{font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}
 </style>
 </head>
 <body>
@@ -1038,7 +1064,7 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
       </button>
       — скидка 15% на первый пакет</span>
     <span class="dot hide-m"></span>
-    <span class="hide-m">Одна генерация ≈ <b>26 ₽</b></span>
+    <span class="hide-m">За человека ≈ <b>26 ₽</b></span>
   </div>
 </div>
 
@@ -1124,7 +1150,7 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 
           <ul class="hero-points">
             <li><b>30 секунд</b> вместо недели ожидания</li>
-            <li>от <b>26 ₽</b> за кадр</li>
+            <li>от <b>26 ₽</b> за человека</li>
             <li>оплата СБП или картой</li>
           </ul>
 
@@ -2481,7 +2507,7 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
         <span class="sec-line"></span>
       </div>
       <h2 class="display sec-title reveal">Пакеты токенов <em>вместо подписки</em></h2>
-      <p class="sec-sub reveal">Одна генерация — 50 токенов ≈ 26 ₽.
+      <p class="sec-sub reveal">50 токенов за каждого человека в кадре ≈ 26 ₽.
         Токены покупаются один раз и не сгорают.</p>
 
       <div class="pkgs reveal">
@@ -2517,6 +2543,21 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <div class="pkg-per">≈ 100 фотографий · 18 ₽ за кадр</div>
           <a class="btn btn-ghost btn-block" href="https://t.me/MIRANA_NS_bot">Купить в боте</a>
         </article>
+      </div>
+
+      <div class="people-price reveal">
+        <div class="pp-head">
+          <span class="pp-title">Сколько человек в кадре</span>
+          <span class="pp-note">50 токенов за каждого · в больших пакетах дешевле</span>
+        </div>
+        <ul class="pp-list">
+          <li><b>1</b><span class="pp-who">человек</span><span class="pp-sum">26 ₽</span></li>
+          <li><b>2</b><span class="pp-who">человека</span><span class="pp-sum">52 ₽</span></li>
+          <li><b>3</b><span class="pp-who">человека</span><span class="pp-sum">78 ₽</span></li>
+          <li><b>4</b><span class="pp-who">человека</span><span class="pp-sum">104 ₽</span></li>
+        </ul>
+        <p class="pp-foot">Четыре человека в кадре из пакета «Для больших планов» — 72 ₽,
+          то есть 18 ₽ за человека.</p>
       </div>
 
       <div class="pay-note reveal">
@@ -2576,6 +2617,14 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <summary>Сколько ждать результат?<span class="plus" aria-hidden="true"></span></summary>
           <div class="faq-a"><p>Около 30 секунд после запуска. Готовый кадр приходит прямо в бот,
             его можно сохранить в галерею телефона.</p></div>
+        </details>
+
+        <details>
+          <summary>Сколько стоит кадр, если в нём несколько человек?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p>50 токенов за каждого человека в кадре. Двое — 100 токенов,
+            это ≈ 52 ₽, трое — ≈ 78 ₽, четверо — ≈ 104 ₽. В больших пакетах дешевле:
+            из пакета за 1799 ₽ человек выходит по 18 ₽, то есть кадр с четырьмя — 72 ₽.
+            Сколько фото нужно для конкретного образа, бот подскажет перед запуском.</p></div>
         </details>
 
         <details>
@@ -3093,6 +3142,8 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           "acceptedAnswer": { "@type": "Answer", "text": "Одна генерация — 50 токенов ≈ 26 ₽. Пакеты: 500 токенов за 259 ₽, 1000 за 459 ₽, 2500 за 999 ₽, 5000 за 1799 ₽." } },
         { "@type": "Question", "name": "Сколько ждать результат?",
           "acceptedAnswer": { "@type": "Answer", "text": "Около 30 секунд после запуска. Готовый кадр приходит в бот." } },
+        { "@type": "Question", "name": "Сколько стоит кадр, если в нём несколько человек?",
+          "acceptedAnswer": { "@type": "Answer", "text": "50 токенов за каждого человека в кадре. Двое — 100 токенов ≈ 52 ₽, трое ≈ 78 ₽, четверо ≈ 104 ₽. В большом пакете человек выходит по 18 ₽." } },
         { "@type": "Question", "name": "Как оплатить и что делать с VPN?",
           "acceptedAnswer": { "@type": "Answer", "text": "Оплата — СБП по QR-коду или картой. Если СБП не открывается, отключите VPN." } }
       ]
