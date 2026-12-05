@@ -35,7 +35,7 @@ TOKEN_FILE = SECRETS / "github.token"
 REPO_FILE = SECRETS / "github.repo"
 API = "https://api.github.com"
 
-SKIP_DIRS = {"_raw", "_review", "__pycache__", ".secrets", ".git", "inbox"}
+SKIP_DIRS = {"_raw", "_review", "__pycache__", ".secrets", ".git", "inbox", "out"}
 SKIP_PREFIXES = (".chrome",)
 SKIP_SUFFIXES = {".pyc"}
 
