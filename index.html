@@ -999,7 +999,7 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
   box-shadow:0 4px 14px rgba(0,0,0,.4);
 }
 .tile-new + .tile-people{top:46px}
-.tile-marks{position:absolute;inset:0;z-index:3;pointer-events:none}
+.tile-marks{display:none}
 .tile-mark{
   position:absolute;transform:translate(-50%,-50%);
   width:22px;height:22px;border-radius:50%;display:grid;place-items:center;
@@ -1009,6 +1009,7 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 }
 .lb-photo{position:relative;display:block;min-width:0}
 .lb-marks{position:absolute;inset:0;pointer-events:none;display:block}
+.lb-marks:empty{display:none}
 .lb-marks .tile-mark{
   width:30px;height:30px;font-size:14px;
   background:rgba(11,11,13,.55);color:#F3EFE7;border:1px solid rgba(233,211,160,.8);
@@ -2906,18 +2907,15 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
     lbIdx.textContent = idx ? "Образ " + idx.textContent : "";
     lbCta.href = tile.getAttribute("href");
     var people = parseInt(tile.getAttribute("data-people") || "1", 10);
-    var hint = document.getElementById("lbHint");
-    if (people > 1) {
-      hint.hidden = false;
-      hint.textContent = "Номера на кадре — порядок загрузки: бот попросит " + people + " фото по одному.";
-      lbCta.textContent = "Загрузить " + people + " фото";
-    } else {
-      hint.hidden = true;
-      hint.textContent = "";
-      lbCta.textContent = "Выбрать этот образ";
-    }
     var marks = tile.querySelector(".tile-marks");
-    lbMarks.innerHTML = marks ? marks.innerHTML : "";
+    lb.dataset.step = "preview";
+    lb.dataset.people = String(people);
+    lb.dataset.marks = marks ? marks.innerHTML : "";
+    lbMarks.innerHTML = "";
+    lbHint.hidden = true;
+    lbHint.textContent = "";
+    lbCta.textContent = "Выбрать этот образ";
+    lbMarks.innerHTML = "";
     lb.hidden = false;
     document.body.classList.add("menu-open");
     if (lbClose) lbClose.focus({ preventScroll: true });
@@ -2938,8 +2936,23 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
       });
     });
     lb.addEventListener("click", function (e) {
-      if (e.target.hasAttribute("data-lb-close")) closeLightbox();
+      if (e.target.hasAttribute("data-lb-close")) {
+        closeLightbox();
+      }
     });
+    lbCta.addEventListener("click", function (e) {
+      var people = parseInt(lb.dataset.people || "1", 10);
+      if (lb.dataset.step === "preview" && people > 1) {
+        e.preventDefault();
+        lb.dataset.step = "order";
+        lbMarks.innerHTML = lb.dataset.marks || "";
+        lbHint.hidden = false;
+        lbHint.textContent = "Загрузите фото по порядку: бот попросит " + people +
+          " фото по одному — в порядке номеров на кадре.";
+        lbCta.textContent = "Продолжить в Telegram";
+      }
+    });
+
     document.addEventListener("keydown", function (e) {
       if (lb.hidden) return;
       if (e.key === "Escape") {
