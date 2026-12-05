@@ -135,14 +135,21 @@ def convert_image(src: Path, dst: Path) -> tuple[int, int, float]:
 # сборка галереи
 # --------------------------------------------------------------------------- #
 def render_chips(data: dict) -> str:
-    used = {i["category"] for i in active_items(data)}
-    chips = ['        <button class="chip active" data-cat="all" aria-pressed="true">Все</button>']
+    items = active_items(data)
+    used = {i["category"] for i in items}
+    total = len(items)
+    chips = [
+        '        <button class="chip active" data-cat="all" aria-pressed="true">'
+        f'<span class="chip-t">Все</span><span class="chip-n">{total}</span></button>'
+    ]
     for category in data.get("categories", []):
         if category["id"] not in used:
             continue
+        count = sum(1 for i in items if i["category"] == category["id"])
         chips.append(
             f'        <button class="chip" data-cat="{category["id"]}" aria-pressed="false">'
-            f'{category["title"]}</button>'
+            f'<span class="chip-t">{category["title"]}</span>'
+            f'<span class="chip-n">{count}</span></button>'
         )
     return "\n".join(chips)
 
@@ -154,14 +161,20 @@ def render_tiles(data: dict) -> str:
         alt = f'Образ «{item["title"]}» — фотосессия в этом образе'
         badge = '          <span class="tile-new">Новое</span>\n' if item.get("new") else ""
         meta_desc = f'\n            <span class="tile-desc">{desc}</span>' if desc else ""
+        name = item["file"].split("/")[-1]
+        small = f'img/sm/{name}'
         blocks.append(
             f'        <a class="tile" href="{bot_link(item)}" data-cat="{item["category"]}">\n'
-            f'          <img src="{item["file"]}" alt="{alt}" loading="lazy" width="{OUT_W}" height="{OUT_H}">\n'
+            f'          <img src="{item["file"]}" srcset="{small} 450w, {item["file"]} 900w"\n'
+            f'               sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"\n'
+            f'               alt="{alt}" loading="lazy" decoding="async" '
+            f'width="{OUT_W}" height="{OUT_H}">\n'
             f'{badge}'
             f'          <span class="tile-idx">{index:02d}</span>\n'
             f'          <span class="tile-meta">\n'
             f'            <span class="tile-title">{item["title"]}</span>{meta_desc}\n'
             f'          </span>\n'
+            f'          <span class="tile-cta">Выбрать образ <span aria-hidden="true">→</span></span>\n'
             f'        </a>'
         )
     return "\n\n".join(blocks)

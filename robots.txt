@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 
-# После привязки домена раскомментируйте строку ниже, подставив свой адрес:
-# Sitemap: https://<домен>/sitemap.xml
+Sitemap: https://2012kras2012-byte.github.io/MIRANA/sitemap.xml
+
+# После привязки домена замените адрес на свой (scripts/set-domain.ps1 сделает это сам)
