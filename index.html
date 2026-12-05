@@ -975,22 +975,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .menu-legal a{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#7E776A}
 .menu-legal a:hover{color:var(--gold-light)}
 
-/* --- v5: бейдж «сколько человек в кадре» --- */
-.tile-people{
-  position:absolute;top:14px;left:14px;z-index:3;
-  display:inline-flex;align-items:center;gap:6px;
-  padding:5px 9px;border-radius:8px;
-  font-size:10px;letter-spacing:.02em;color:#F1EADD;
-  background:rgba(8,8,10,.55);border:1px solid rgba(255,255,255,.18);
-  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
-}
-.tile-people::before{
-  content:"";width:5px;height:5px;border-radius:50%;
-  background:var(--gold);flex:none;opacity:.9;
-}
-@media (max-width:760px){
-  .tile-people{top:10px;left:10px;font-size:9.5px;padding:4px 8px}
-}
 </style>
 </head>
 <body>
@@ -1196,7 +1180,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/smeh-s-dedom-morozom.webp" srcset="img/sm/smeh-s-dedom-morozom.webp 450w, img/smeh-s-dedom-morozom.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Смех с Дедом Морозом» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">01</span>
           <span class="tile-meta">
             <span class="tile-title">Смех с Дедом Морозом</span>
@@ -1208,7 +1191,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/u-elki-s-bantom.webp" srcset="img/sm/u-elki-s-bantom.webp 450w, img/u-elki-s-bantom.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «У ёлки с бантом» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">02</span>
           <span class="tile-meta">
             <span class="tile-title">У ёлки с бантом</span>
@@ -1220,7 +1202,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/kakao-u-kamina.webp" srcset="img/sm/kakao-u-kamina.webp 450w, img/kakao-u-kamina.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Какао у камина» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">03</span>
           <span class="tile-meta">
             <span class="tile-title">Какао у камина</span>
@@ -1232,7 +1213,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/yunyj-volshebnik.webp" srcset="img/sm/yunyj-volshebnik.webp 450w, img/yunyj-volshebnik.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Юный волшебник» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">04</span>
           <span class="tile-meta">
             <span class="tile-title">Юный волшебник</span>
@@ -1244,7 +1224,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/sova-i-svechi.webp" srcset="img/sm/sova-i-svechi.webp 450w, img/sova-i-svechi.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Сова и свечи» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">05</span>
           <span class="tile-meta">
             <span class="tile-title">Сова и свечи</span>
@@ -1256,7 +1235,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/uchitel-i-uchenik.webp" srcset="img/sm/uchitel-i-uchenik.webp 450w, img/uchitel-i-uchenik.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Учитель и ученик» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">06</span>
           <span class="tile-meta">
             <span class="tile-title">Учитель и ученик</span>
@@ -1268,7 +1246,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/devochka-i-ded-moroz.webp" srcset="img/sm/devochka-i-ded-moroz.webp 450w, img/devochka-i-ded-moroz.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Девочка и Дед Мороз» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">07</span>
           <span class="tile-meta">
             <span class="tile-title">Девочка и Дед Мороз</span>
@@ -1280,7 +1257,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/severnyj-olen.webp" srcset="img/sm/severnyj-olen.webp 450w, img/severnyj-olen.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Северный олень» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">08</span>
           <span class="tile-meta">
             <span class="tile-title">Северный олень</span>
@@ -1292,7 +1268,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/krasnaya-shapka.webp" srcset="img/sm/krasnaya-shapka.webp 450w, img/krasnaya-shapka.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Красная шапка» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">09</span>
           <span class="tile-meta">
             <span class="tile-title">Красная шапка</span>
@@ -1304,7 +1279,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/malysh-s-dedom-morozom.webp" srcset="img/sm/malysh-s-dedom-morozom.webp 450w, img/malysh-s-dedom-morozom.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Малыш с Дедом Морозом» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">10</span>
           <span class="tile-meta">
             <span class="tile-title">Малыш с Дедом Морозом</span>
@@ -1316,7 +1290,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/pismo-dedu-morozu.webp" srcset="img/sm/pismo-dedu-morozu.webp 450w, img/pismo-dedu-morozu.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Письмо Деду Морозу» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">11</span>
           <span class="tile-meta">
             <span class="tile-title">Письмо Деду Морозу</span>
@@ -1328,7 +1301,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/pod-elkoj-s-dedom.webp" srcset="img/sm/pod-elkoj-s-dedom.webp 450w, img/pod-elkoj-s-dedom.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Под ёлкой с Дедом» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">12</span>
           <span class="tile-meta">
             <span class="tile-title">Под ёлкой с Дедом</span>
@@ -1340,7 +1312,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/schelkunchik-i-malchik.webp" srcset="img/sm/schelkunchik-i-malchik.webp 450w, img/schelkunchik-i-malchik.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Щелкунчик и мальчик» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">13</span>
           <span class="tile-meta">
             <span class="tile-title">Щелкунчик и мальчик</span>
@@ -1352,7 +1323,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/schelkunchik-i-devochka.webp" srcset="img/sm/schelkunchik-i-devochka.webp 450w, img/schelkunchik-i-devochka.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Щелкунчик и девочка» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">14</span>
           <span class="tile-meta">
             <span class="tile-title">Щелкунчик и девочка</span>
@@ -1364,7 +1334,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/devochka-s-yagnenkom.webp" srcset="img/sm/devochka-s-yagnenkom.webp 450w, img/devochka-s-yagnenkom.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Девочка с ягнёнком» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">15</span>
           <span class="tile-meta">
             <span class="tile-title">Девочка с ягнёнком</span>
@@ -1376,7 +1345,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/god-2027.webp" srcset="img/sm/god-2027.webp 450w, img/god-2027.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Год 2027» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">16</span>
           <span class="tile-meta">
             <span class="tile-title">Год 2027</span>
@@ -1388,7 +1356,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/koza-i-devochka.webp" srcset="img/sm/koza-i-devochka.webp 450w, img/koza-i-devochka.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Коза и девочка» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">17</span>
           <span class="tile-meta">
             <span class="tile-title">Коза и девочка</span>
@@ -1400,7 +1367,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/loshad-i-sani.webp" srcset="img/sm/loshad-i-sani.webp 450w, img/loshad-i-sani.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Лошадь и сани» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">18</span>
           <span class="tile-meta">
             <span class="tile-title">Лошадь и сани</span>
@@ -1412,7 +1378,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/loshad-i-grinch.webp" srcset="img/sm/loshad-i-grinch.webp 450w, img/loshad-i-grinch.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Лошадь и Гринч» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">19</span>
           <span class="tile-meta">
             <span class="tile-title">Лошадь и Гринч</span>
@@ -1424,7 +1389,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/koza-i-krasnoe-plate.webp" srcset="img/sm/koza-i-krasnoe-plate.webp 450w, img/koza-i-krasnoe-plate.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Коза и красное платье» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">20</span>
           <span class="tile-meta">
             <span class="tile-title">Коза и красное платье</span>
@@ -1436,7 +1400,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/olen-nad-golovoj.webp" srcset="img/sm/olen-nad-golovoj.webp 450w, img/olen-nad-golovoj.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Олень над головой» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">21</span>
           <span class="tile-meta">
             <span class="tile-title">Олень над головой</span>
@@ -1448,7 +1411,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/kokoshnik-i-koza.webp" srcset="img/sm/kokoshnik-i-koza.webp 450w, img/kokoshnik-i-koza.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Кокошник и коза» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">22</span>
           <span class="tile-meta">
             <span class="tile-title">Кокошник и коза</span>
@@ -1460,7 +1422,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/yagnenok-v-dveryah.webp" srcset="img/sm/yagnenok-v-dveryah.webp 450w, img/yagnenok-v-dveryah.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Ягнёнок в дверях» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">23</span>
           <span class="tile-meta">
             <span class="tile-title">Ягнёнок в дверях</span>
@@ -1472,7 +1433,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/elka-v-gorode.webp" srcset="img/sm/elka-v-gorode.webp 450w, img/elka-v-gorode.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Ёлка в городе» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">24</span>
           <span class="tile-meta">
             <span class="tile-title">Ёлка в городе</span>
@@ -1484,7 +1444,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/plate-elka.webp" srcset="img/sm/plate-elka.webp 450w, img/plate-elka.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Платье-ёлка» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">25</span>
           <span class="tile-meta">
             <span class="tile-title">Платье-ёлка</span>
@@ -1496,7 +1455,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/grinch-i-podarki.webp" srcset="img/sm/grinch-i-podarki.webp 450w, img/grinch-i-podarki.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Гринч и подарки» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">26</span>
           <span class="tile-meta">
             <span class="tile-title">Гринч и подарки</span>
@@ -1508,7 +1466,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/otrazhenie-v-share.webp" srcset="img/sm/otrazhenie-v-share.webp 450w, img/otrazhenie-v-share.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Отражение в шаре» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">27</span>
           <span class="tile-meta">
             <span class="tile-title">Отражение в шаре</span>
@@ -1520,7 +1477,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/obyatiya-s-grinchem.webp" srcset="img/sm/obyatiya-s-grinchem.webp 450w, img/obyatiya-s-grinchem.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Объятия с Гринчем» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">28</span>
           <span class="tile-meta">
             <span class="tile-title">Объятия с Гринчем</span>
@@ -1532,7 +1488,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/grinch-i-bokal.webp" srcset="img/sm/grinch-i-bokal.webp 450w, img/grinch-i-bokal.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Гринч и бокал» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">29</span>
           <span class="tile-meta">
             <span class="tile-title">Гринч и бокал</span>
@@ -1544,7 +1499,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/tron-deda-moroza.webp" srcset="img/sm/tron-deda-moroza.webp 450w, img/tron-deda-moroza.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Трон Деда Мороза» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">30</span>
           <span class="tile-meta">
             <span class="tile-title">Трон Деда Мороза</span>
@@ -1556,7 +1510,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/pryanichnoe-plate.webp" srcset="img/sm/pryanichnoe-plate.webp 450w, img/pryanichnoe-plate.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Пряничное платье» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">31</span>
           <span class="tile-meta">
             <span class="tile-title">Пряничное платье</span>
@@ -1568,7 +1521,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/sneg-i-zheltoe.webp" srcset="img/sm/sneg-i-zheltoe.webp 450w, img/sneg-i-zheltoe.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Снег и жёлтое» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">32</span>
           <span class="tile-meta">
             <span class="tile-title">Снег и жёлтое</span>
@@ -1580,7 +1532,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/krasnoe-plate-u-kamina.webp" srcset="img/sm/krasnoe-plate-u-kamina.webp 450w, img/krasnoe-plate-u-kamina.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Красное платье у камина» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">33</span>
           <span class="tile-meta">
             <span class="tile-title">Красное платье у камина</span>
@@ -1592,7 +1543,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/na-elke-v-zolote.webp" srcset="img/sm/na-elke-v-zolote.webp 450w, img/na-elke-v-zolote.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «На ёлке в золоте» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">34</span>
           <span class="tile-meta">
             <span class="tile-title">На ёлке в золоте</span>
@@ -1604,7 +1554,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/balerina-i-snegovik.webp" srcset="img/sm/balerina-i-snegovik.webp 450w, img/balerina-i-snegovik.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Балерина и снеговик» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">35</span>
           <span class="tile-meta">
             <span class="tile-title">Балерина и снеговик</span>
@@ -1616,7 +1565,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/krasnaya-shapka-i-kukla.webp" srcset="img/sm/krasnaya-shapka-i-kukla.webp 450w, img/krasnaya-shapka-i-kukla.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Красная шапка и кукла» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">36</span>
           <span class="tile-meta">
             <span class="tile-title">Красная шапка и кукла</span>
@@ -1628,7 +1576,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/kokoshnik-u-elki.webp" srcset="img/sm/kokoshnik-u-elki.webp 450w, img/kokoshnik-u-elki.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Кокошник у ёлки» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">37</span>
           <span class="tile-meta">
             <span class="tile-title">Кокошник у ёлки</span>
@@ -1640,7 +1587,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/grinch-i-bengalskie-ogni.webp" srcset="img/sm/grinch-i-bengalskie-ogni.webp 450w, img/grinch-i-bengalskie-ogni.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Гринч и бенгальские огни» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">38</span>
           <span class="tile-meta">
             <span class="tile-title">Гринч и бенгальские огни</span>
@@ -1652,7 +1598,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/syurpriz-s-dedom.webp" srcset="img/sm/syurpriz-s-dedom.webp 450w, img/syurpriz-s-dedom.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Сюрприз с Дедом» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">39</span>
           <span class="tile-meta">
             <span class="tile-title">Сюрприз с Дедом</span>
@@ -1664,7 +1609,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/poceluj-s-dedom-morozom.webp" srcset="img/sm/poceluj-s-dedom-morozom.webp 450w, img/poceluj-s-dedom-morozom.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Поцелуй с Дедом Морозом» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">40</span>
           <span class="tile-meta">
             <span class="tile-title">Поцелуй с Дедом Морозом</span>
@@ -1676,7 +1620,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/bant-podarok.webp" srcset="img/sm/bant-podarok.webp 450w, img/bant-podarok.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Бант-подарок» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">41</span>
           <span class="tile-meta">
             <span class="tile-title">Бант-подарок</span>
@@ -1688,7 +1631,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/bant-i-girlyandy.webp" srcset="img/sm/bant-i-girlyandy.webp 450w, img/bant-i-girlyandy.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Бант и гирлянды» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">42</span>
           <span class="tile-meta">
             <span class="tile-title">Бант и гирлянды</span>
@@ -1700,7 +1642,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/ded-moroz-i-sputnica.webp" srcset="img/sm/ded-moroz-i-sputnica.webp 450w, img/ded-moroz-i-sputnica.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Дед Мороз и спутница» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">43</span>
           <span class="tile-meta">
             <span class="tile-title">Дед Мороз и спутница</span>
@@ -1712,7 +1653,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/grinch-i-poceluj.webp" srcset="img/sm/grinch-i-poceluj.webp 450w, img/grinch-i-poceluj.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Гринч и поцелуй» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">2 человека</span>
           <span class="tile-idx">44</span>
           <span class="tile-meta">
             <span class="tile-title">Гринч и поцелуй</span>
@@ -1724,7 +1664,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/zimnyaya-skazka.webp" srcset="img/sm/zimnyaya-skazka.webp 450w, img/zimnyaya-skazka.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Зимняя сказка» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">45</span>
           <span class="tile-meta">
             <span class="tile-title">Зимняя сказка</span>
@@ -1736,7 +1675,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/novogodnij-shar.webp" srcset="img/sm/novogodnij-shar.webp 450w, img/novogodnij-shar.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Новогодний шар» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">46</span>
           <span class="tile-meta">
             <span class="tile-title">Новогодний шар</span>
@@ -1748,7 +1686,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/novogodnyaya-noch.webp" srcset="img/sm/novogodnyaya-noch.webp 450w, img/novogodnyaya-noch.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Новогодняя ночь» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">47</span>
           <span class="tile-meta">
             <span class="tile-title">Новогодняя ночь</span>
@@ -1760,7 +1697,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/uyutnyj-vecher.webp" srcset="img/sm/uyutnyj-vecher.webp 450w, img/uyutnyj-vecher.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Уютный вечер» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">48</span>
           <span class="tile-meta">
             <span class="tile-title">Уютный вечер</span>
@@ -1772,7 +1708,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/krasnyj-telefon.webp" srcset="img/sm/krasnyj-telefon.webp 450w, img/krasnyj-telefon.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Красный телефон» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">49</span>
           <span class="tile-meta">
             <span class="tile-title">Красный телефон</span>
@@ -1784,7 +1719,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/krasnaya-mashina.webp" srcset="img/sm/krasnaya-mashina.webp 450w, img/krasnaya-mashina.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Красная машина» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">50</span>
           <span class="tile-meta">
             <span class="tile-title">Красная машина</span>
@@ -1796,7 +1730,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/obraz-2027.webp" srcset="img/sm/obraz-2027.webp 450w, img/obraz-2027.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «2027» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">51</span>
           <span class="tile-meta">
             <span class="tile-title">2027</span>
@@ -1808,7 +1741,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/s-novym-godom.webp" srcset="img/sm/s-novym-godom.webp 450w, img/s-novym-godom.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «С Новым годом!» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">52</span>
           <span class="tile-meta">
             <span class="tile-title">С Новым годом!</span>
@@ -1820,7 +1752,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/krasnoe-chernoe.webp" srcset="img/sm/krasnoe-chernoe.webp 450w, img/krasnoe-chernoe.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Красное чёрное» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">53</span>
           <span class="tile-meta">
             <span class="tile-title">Красное чёрное</span>
@@ -1832,7 +1763,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/rozovyj-prazdnik.webp" srcset="img/sm/rozovyj-prazdnik.webp 450w, img/rozovyj-prazdnik.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Розовый праздник» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">54</span>
           <span class="tile-meta">
             <span class="tile-title">Розовый праздник</span>
@@ -1844,7 +1774,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/novogodnie-sergi.webp" srcset="img/sm/novogodnie-sergi.webp 450w, img/novogodnie-sergi.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Новогодние серьги» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">55</span>
           <span class="tile-meta">
             <span class="tile-title">Новогодние серьги</span>
@@ -1856,7 +1785,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/krasnyj-kokoshnik.webp" srcset="img/sm/krasnyj-kokoshnik.webp 450w, img/krasnyj-kokoshnik.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Красный кокошник» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">56</span>
           <span class="tile-meta">
             <span class="tile-title">Красный кокошник</span>
@@ -1868,7 +1796,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/bant-poyas.webp" srcset="img/sm/bant-poyas.webp 450w, img/bant-poyas.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Бант пояс» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">57</span>
           <span class="tile-meta">
             <span class="tile-title">Бант пояс</span>
@@ -1880,7 +1807,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/v-novogodnem-share.webp" srcset="img/sm/v-novogodnem-share.webp 450w, img/v-novogodnem-share.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «В Новогоднем шаре» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">58</span>
           <span class="tile-meta">
             <span class="tile-title">В Новогоднем шаре</span>
@@ -1892,7 +1818,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/shikarnyj-bant.webp" srcset="img/sm/shikarnyj-bant.webp 450w, img/shikarnyj-bant.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Шикарный бант» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">59</span>
           <span class="tile-meta">
             <span class="tile-title">Шикарный бант</span>
@@ -1904,7 +1829,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/v-share.webp" srcset="img/sm/v-share.webp 450w, img/v-share.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «В шаре» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">60</span>
           <span class="tile-meta">
             <span class="tile-title">В шаре</span>
@@ -1916,7 +1840,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/varezhki.webp" srcset="img/sm/varezhki.webp 450w, img/varezhki.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Варежки» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">61</span>
           <span class="tile-meta">
             <span class="tile-title">Варежки</span>
@@ -1928,7 +1851,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/plate-serebro.webp" srcset="img/sm/plate-serebro.webp 450w, img/plate-serebro.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Платье серебро» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">62</span>
           <span class="tile-meta">
             <span class="tile-title">Платье серебро</span>
@@ -1940,7 +1862,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/studiya-sviter.webp" srcset="img/sm/studiya-sviter.webp 450w, img/studiya-sviter.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Студия свитер» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">63</span>
           <span class="tile-meta">
             <span class="tile-title">Студия свитер</span>
@@ -1952,7 +1873,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/kokoshnik.webp" srcset="img/sm/kokoshnik.webp 450w, img/kokoshnik.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Кокошник» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">64</span>
           <span class="tile-meta">
             <span class="tile-title">Кокошник</span>
@@ -1964,7 +1884,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/vkusnyj-ledenec.webp" srcset="img/sm/vkusnyj-ledenec.webp 450w, img/vkusnyj-ledenec.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Вкусный леденец» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">65</span>
           <span class="tile-meta">
             <span class="tile-title">Вкусный леденец</span>
@@ -1976,7 +1895,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/ledenec.webp" srcset="img/sm/ledenec.webp 450w, img/ledenec.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Леденец» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">66</span>
           <span class="tile-meta">
             <span class="tile-title">Леденец</span>
@@ -1988,7 +1906,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/v-share-ii.webp" srcset="img/sm/v-share-ii.webp 450w, img/v-share-ii.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «В шаре II» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">67</span>
           <span class="tile-meta">
             <span class="tile-title">В шаре II</span>
@@ -2000,7 +1917,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/krasnyj-bant.webp" srcset="img/sm/krasnyj-bant.webp 450w, img/krasnyj-bant.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Красный бант» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">68</span>
           <span class="tile-meta">
             <span class="tile-title">Красный бант</span>
@@ -2012,7 +1928,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/novogodnij-blesk.webp" srcset="img/sm/novogodnij-blesk.webp 450w, img/novogodnij-blesk.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Новогодний блеск» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">69</span>
           <span class="tile-meta">
             <span class="tile-title">Новогодний блеск</span>
@@ -2024,7 +1939,6 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
           <img src="img/yabloki-na-snegu.webp" srcset="img/sm/yabloki-na-snegu.webp 450w, img/yabloki-na-snegu.webp 900w"
                sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"
                alt="Образ «Яблоки на снегу» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
-          <span class="tile-people">1 человек</span>
           <span class="tile-idx">70</span>
           <span class="tile-meta">
             <span class="tile-title">Яблоки на снегу</span>
@@ -2037,8 +1951,8 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
       <button class="gallery-more" type="button" id="galleryMore" hidden>
         Показать ещё <span id="galleryMoreRest"></span>
       </button>
-      <p class="gallery-note">На карточках отмечено, сколько человек в кадре.
-        Сколько фото загружать — бот подскажет перед запуском. Оплата и генерация — в боте.</p>
+      <p class="gallery-note">Нажмите на образ — откроется бот, там выберете своё фото
+        и заберёте готовый кадр. Оплата и генерация — в боте.</p>
     </div>
   </section>
 
