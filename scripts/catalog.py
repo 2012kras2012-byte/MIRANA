@@ -50,7 +50,12 @@ OUT_W, OUT_H = 900, 1125
 
 
 def bot_link(item: dict) -> str:
-    """Ссылка в бота с конкретным образом: бот откроет этот образ сразу."""
+    """Ссылка в бота с конкретным образом: бот откроет этот образ сразу.
+
+    Для образов, которых ещё нет в боте (no_start), ведём просто в бота.
+    """
+    if item.get("no_start"):
+        return BOT_URL
     return f"{BOT_URL}?start=obra_{item['id']}"
 
 TRANSLIT = {
@@ -100,8 +105,13 @@ def active_items(data: dict) -> list[dict]:
         except ValueError:
             return 0
 
-    # свежая дата — выше; внутри одного дня сохраняем порядок добавления
-    return sorted(items, key=lambda i: (-day(i), i.get("order", i["id"]), i["id"]))
+    # помеченные «новое» — выше; дальше свежая дата, внутри дня порядок добавления
+    return sorted(items, key=lambda i: (
+        0 if i.get("new") else 1,
+        -day(i),
+        i.get("order", i["id"]),
+        i["id"],
+    ))
 
 
 def category_title(data: dict, cat_id: str) -> str:
