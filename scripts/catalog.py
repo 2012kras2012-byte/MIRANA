@@ -173,13 +173,31 @@ def render_tiles(data: dict) -> str:
         meta_desc = f'\n            <span class="tile-desc">{desc}</span>' if desc else ""
         name = item["file"].split("/")[-1]
         small = f'img/sm/{name}'
+        people = int(item.get("people", 1) or 1)
+        people_badge = (
+            f'          <span class="tile-people">{people} фото</span>\n'
+            if people > 1 else ""
+        )
+        points = item.get("points") or []
+        marks = ""
+        if points:
+            marks = (
+                '          <span class="tile-marks" aria-hidden="true">'
+                + "".join(
+                    f'<span class="tile-mark" style="left:{x}%;top:{y}%">{i + 1}</span>'
+                    for i, (x, y) in enumerate(points)
+                )
+                + "</span>\n"
+            )
         blocks.append(
-            f'        <a class="tile" href="{bot_link(item)}" data-cat="{item["category"]}">\n'
+            f'        <a class="tile" href="{bot_link(item)}" data-cat="{item["category"]}" data-people="{people}">\n'
             f'          <img src="{item["file"]}" srcset="{small} 450w, {item["file"]} 900w"\n'
             f'               sizes="(max-width: 760px) 46vw, (max-width: 1180px) 31vw, 23vw"\n'
             f'               alt="{alt}" loading="lazy" decoding="async" '
             f'width="{OUT_W}" height="{OUT_H}">\n'
             f'{badge}'
+            f'{people_badge}'
+            f'{marks}'
             f'          <span class="tile-idx">{index:02d}</span>\n'
             f'          <span class="tile-meta">\n'
             f'            <span class="tile-title">{item["title"]}</span>{meta_desc}\n'
