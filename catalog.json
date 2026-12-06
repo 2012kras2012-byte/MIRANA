@@ -57,9 +57,20 @@
       "category": "mama",
       "file": "img/len-i-shtory.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 2,
+      "points": [
+        [
+          30,
+          22
+        ],
+        [
+          58,
+          29
+        ]
+      ]
     },
     {
       "id": 2,
@@ -69,9 +80,24 @@
       "category": "semya",
       "file": "img/semejnyj-portret.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 3,
+      "points": [
+        [
+          28,
+          26
+        ],
+        [
+          48,
+          38
+        ],
+        [
+          66,
+          19
+        ]
+      ]
     },
     {
       "id": 3,
@@ -81,9 +107,24 @@
       "category": "semya",
       "file": "img/kashmir.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 3,
+      "points": [
+        [
+          26,
+          13
+        ],
+        [
+          47,
+          13
+        ],
+        [
+          68,
+          22
+        ]
+      ]
     },
     {
       "id": 4,
@@ -93,9 +134,20 @@
       "category": "mama",
       "file": "img/fotobudka.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 2,
+      "points": [
+        [
+          29,
+          27
+        ],
+        [
+          66,
+          40
+        ]
+      ]
     },
     {
       "id": 5,
@@ -105,9 +157,24 @@
       "category": "semya",
       "file": "img/osennij-park.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 3,
+      "points": [
+        [
+          27,
+          16
+        ],
+        [
+          49,
+          33
+        ],
+        [
+          72,
+          11
+        ]
+      ]
     },
     {
       "id": 6,
@@ -117,9 +184,20 @@
       "category": "mama",
       "file": "img/maminy-obyatiya.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 2,
+      "points": [
+        [
+          50,
+          32
+        ],
+        [
+          66,
+          36
+        ]
+      ]
     },
     {
       "id": 7,
@@ -129,9 +207,20 @@
       "category": "mama",
       "file": "img/piony.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 2,
+      "points": [
+        [
+          48,
+          19
+        ],
+        [
+          62,
+          28
+        ]
+      ]
     },
     {
       "id": 8,
@@ -141,9 +230,10 @@
       "category": "mama",
       "file": "img/utro.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 1
     },
     {
       "id": 9,
@@ -153,9 +243,20 @@
       "category": "papa",
       "file": "img/papina-opora.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 2,
+      "points": [
+        [
+          52,
+          18
+        ],
+        [
+          66,
+          55
+        ]
+      ]
     },
     {
       "id": 10,
@@ -165,9 +266,20 @@
       "category": "papa",
       "file": "img/plechom-k-plechu.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 2,
+      "points": [
+        [
+          35,
+          22
+        ],
+        [
+          66,
+          38
+        ]
+      ]
     },
     {
       "id": 11,
@@ -177,9 +289,24 @@
       "category": "semya",
       "file": "img/zimnij.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 3,
+      "points": [
+        [
+          33,
+          14
+        ],
+        [
+          45,
+          54
+        ],
+        [
+          65,
+          30
+        ]
+      ]
     },
     {
       "id": 12,
@@ -189,9 +316,24 @@
       "category": "semya",
       "file": "img/novogodnij.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 3,
+      "points": [
+        [
+          33,
+          22
+        ],
+        [
+          47,
+          42
+        ],
+        [
+          57,
+          17
+        ]
+      ]
     },
     {
       "id": 13,
@@ -201,9 +343,10 @@
       "category": "vzroslye",
       "file": "img/noch-u-okna.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 1
     },
     {
       "id": 14,
@@ -213,9 +356,10 @@
       "category": "vzroslye",
       "file": "img/klassicheskij.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 1
     },
     {
       "id": 15,
@@ -225,9 +369,10 @@
       "category": "vzroslye",
       "file": "img/yuvelirnyj.webp",
       "new": false,
-      "active": false,
+      "active": true,
       "uses": 0,
-      "created": "2026-12-04"
+      "created": "2026-12-04",
+      "people": 1
     },
     {
       "id": 16,
