@@ -751,11 +751,12 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .ribbon-track{display:flex;width:max-content;animation:ribbonMove 70s linear infinite}
 .ribbon:hover .ribbon-track,.ribbon:focus-within .ribbon-track{animation-play-state:paused}
 .ribbon-item{
-  position:relative;flex:none;width:132px;margin-right:14px;aspect-ratio:4/5;
+  display:block;cursor:pointer;position:relative;flex:none;width:132px;margin-right:14px;aspect-ratio:4/5;
   border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--panel);
 }
 .ribbon-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.6,.2,1)}
 .ribbon-item:hover img{transform:scale(1.06)}
+.ribbon-item:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @keyframes ribbonMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){
   .ribbon-track{animation:none}
@@ -1205,7 +1206,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
   </section>
 
   <!-- ───── кинолента образов ───── -->
-  <section class="ribbon" aria-hidden="true">
+  <section class="ribbon" aria-label="Примеры образов">
     <div class="ribbon-track">
             <span class="ribbon-item"><img src="img/thumbs/len-i-shtory.webp" alt="" width="264" height="330" loading="lazy" decoding="async"></span>
             <span class="ribbon-item"><img src="img/thumbs/kashmir.webp" alt="" width="264" height="330" loading="lazy" decoding="async"></span>
@@ -3222,6 +3223,71 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
     });
   } else {
     items.forEach(function (el) { el.classList.add("in"); });
+  }
+
+  /* ---------- лента образов: случайная подборка из разных сессий ---------- */
+  var ribbonTrack = document.querySelector(".ribbon-track");
+  if (ribbonTrack && tiles.length) {
+    var shuffle = function (arr) {
+      for (var i = arr.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = arr[i]; arr[i] = arr[j]; arr[j] = tmp;
+      }
+      return arr;
+    };
+    var groups = {};
+    tiles.forEach(function (tile) {
+      var cat = tile.getAttribute("data-cat") || "all";
+      (groups[cat] = groups[cat] || []).push(tile);
+    });
+    var cats = shuffle(Object.keys(groups));
+    cats.forEach(function (c) { shuffle(groups[c]); });
+
+    var picked = [];
+    while (picked.length < 12) {
+      var before = picked.length;
+      for (var k = 0; k < cats.length && picked.length < 12; k++) {
+        if (groups[cats[k]].length) picked.push(groups[cats[k]].pop());
+      }
+      if (picked.length === before) break;
+    }
+
+    var buildRibbonItem = function (tile) {
+      var img = tile.querySelector("img");
+      var m = img && (img.getAttribute("src") || "").match(/img\/([^\/]+)\.webp$/);
+      if (!m) return null;
+      var titleEl = tile.querySelector(".tile-title");
+      var link = document.createElement("a");
+      link.className = "ribbon-item";
+      link.href = tile.getAttribute("href") || "#obrasy";
+      link.setAttribute("aria-label", "Открыть образ «" +
+        (titleEl ? titleEl.textContent : "") + "»");
+      link._tile = tile;
+      var im = document.createElement("img");
+      im.src = "img/thumbs/" + m[1] + ".webp";
+      im.alt = "";
+      im.width = 264;
+      im.height = 330;
+      im.loading = "lazy";
+      im.decoding = "async";
+      link.appendChild(im);
+      return link;
+    };
+
+    var frag = document.createDocumentFragment();
+    picked.concat(picked).forEach(function (tile) {
+      var node = buildRibbonItem(tile);
+      if (node) frag.appendChild(node);
+    });
+    ribbonTrack.textContent = "";
+    ribbonTrack.appendChild(frag);
+
+    ribbonTrack.addEventListener("click", function (e) {
+      var link = e.target.closest("a.ribbon-item");
+      if (!link || !link._tile) return;
+      e.preventDefault();
+      openLightbox(link._tile);
+    });
   }
 
   /* ---------- копирование промокодов ---------- */
