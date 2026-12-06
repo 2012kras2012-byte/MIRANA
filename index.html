@@ -1048,6 +1048,13 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 /* --- v8: цифры в антикве — табличные, а не старостильные --- */
 body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 .pkg-price,.pkg-tokens,.pp-sum,.pp-list b,.hero-points b,.faq-a{font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}
+
+/* --- v9: фото в превью строго 4:5, чтобы номера совпадали с лицами --- */
+.lb-photo{position:relative;width:100%;aspect-ratio:4/5;align-self:start;max-height:calc(100vh - 48px);overflow:hidden}
+.lb-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-height:none}
+@media (max-width:760px){
+  .lb-photo{max-height:none}
+}
 </style>
 </head>
 <body>
@@ -1271,7 +1278,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
                alt="Образ «Мама и малыш на красном» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
           <span class="tile-new">Новое</span>
           <span class="tile-people">2 фото</span>
-          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:16%;top:24%">1</span><span class="tile-mark" style="left:54%;top:33%">2</span></span>
+          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:24%;top:16%">1</span><span class="tile-mark" style="left:49%;top:30%">2</span></span>
           <span class="tile-idx">02</span>
           <span class="tile-meta">
             <span class="tile-title">Мама и малыш на красном</span>
@@ -1285,7 +1292,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
                alt="Образ «Пижамы у ёлки» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
           <span class="tile-new">Новое</span>
           <span class="tile-people">2 фото</span>
-          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:72%;top:19%">1</span><span class="tile-mark" style="left:64%;top:50%">2</span></span>
+          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:66%;top:26%">1</span><span class="tile-mark" style="left:46%;top:45%">2</span></span>
           <span class="tile-idx">03</span>
           <span class="tile-meta">
             <span class="tile-title">Пижамы у ёлки</span>
@@ -1299,7 +1306,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
                alt="Образ «Сердце из ладоней» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
           <span class="tile-new">Новое</span>
           <span class="tile-people">2 фото</span>
-          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:28%;top:38%">1</span><span class="tile-mark" style="left:56%;top:41%">2</span></span>
+          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:39%;top:41%">1</span><span class="tile-mark" style="left:63%;top:42%">2</span></span>
           <span class="tile-idx">04</span>
           <span class="tile-meta">
             <span class="tile-title">Сердце из ладоней</span>
@@ -1313,7 +1320,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
                alt="Образ «Оленьи свитеры» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
           <span class="tile-new">Новое</span>
           <span class="tile-people">2 фото</span>
-          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:30%;top:29%">1</span><span class="tile-mark" style="left:78%;top:30%">2</span></span>
+          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:42%;top:31%">1</span><span class="tile-mark" style="left:66%;top:33%">2</span></span>
           <span class="tile-idx">05</span>
           <span class="tile-meta">
             <span class="tile-title">Оленьи свитеры</span>
@@ -1327,7 +1334,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
                alt="Образ «Гирлянда и объятия» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
           <span class="tile-new">Новое</span>
           <span class="tile-people">2 фото</span>
-          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:28%;top:31%">1</span><span class="tile-mark" style="left:57%;top:36%">2</span></span>
+          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:34%;top:34%">1</span><span class="tile-mark" style="left:71%;top:36%">2</span></span>
           <span class="tile-idx">06</span>
           <span class="tile-meta">
             <span class="tile-title">Гирлянда и объятия</span>
@@ -1341,7 +1348,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
                alt="Образ «Красный бархат» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
           <span class="tile-new">Новое</span>
           <span class="tile-people">2 фото</span>
-          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:50%;top:27%">1</span><span class="tile-mark" style="left:63%;top:36%">2</span></span>
+          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:47%;top:29%">1</span><span class="tile-mark" style="left:61%;top:33%">2</span></span>
           <span class="tile-idx">07</span>
           <span class="tile-meta">
             <span class="tile-title">Красный бархат</span>
@@ -1355,7 +1362,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
                alt="Образ «Семья у ёлки» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
           <span class="tile-new">Новое</span>
           <span class="tile-people">3 фото</span>
-          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:23%;top:30%">1</span><span class="tile-mark" style="left:29%;top:29%">2</span><span class="tile-mark" style="left:38%;top:29%">3</span></span>
+          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:35%;top:36%">1</span><span class="tile-mark" style="left:52%;top:36%">2</span><span class="tile-mark" style="left:68%;top:34%">3</span></span>
           <span class="tile-idx">08</span>
           <span class="tile-meta">
             <span class="tile-title">Семья у ёлки</span>
@@ -1369,7 +1376,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
                alt="Образ «Праздник втроём» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
           <span class="tile-new">Новое</span>
           <span class="tile-people">3 фото</span>
-          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:23%;top:22%">1</span><span class="tile-mark" style="left:54%;top:20%">2</span><span class="tile-mark" style="left:40%;top:35%">3</span></span>
+          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:30%;top:18%">1</span><span class="tile-mark" style="left:52%;top:27%">2</span><span class="tile-mark" style="left:47%;top:51%">3</span></span>
           <span class="tile-idx">09</span>
           <span class="tile-meta">
             <span class="tile-title">Праздник втроём</span>
@@ -1383,7 +1390,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
                alt="Образ «Пижамная ёлка» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
           <span class="tile-new">Новое</span>
           <span class="tile-people">3 фото</span>
-          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:22%;top:45%">1</span><span class="tile-mark" style="left:29%;top:45%">2</span><span class="tile-mark" style="left:36%;top:51%">3</span></span>
+          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:36%;top:41%">1</span><span class="tile-mark" style="left:55%;top:42%">2</span><span class="tile-mark" style="left:66%;top:55%">3</span></span>
           <span class="tile-idx">10</span>
           <span class="tile-meta">
             <span class="tile-title">Пижамная ёлка</span>
@@ -1397,7 +1404,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
                alt="Образ «Белая зима» — фотосессия в этом образе" loading="lazy" decoding="async" width="900" height="1125">
           <span class="tile-new">Новое</span>
           <span class="tile-people">3 фото</span>
-          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:48%;top:21%">1</span><span class="tile-mark" style="left:66%;top:18%">2</span><span class="tile-mark" style="left:71%;top:33%">3</span></span>
+          <span class="tile-marks" aria-hidden="true"><span class="tile-mark" style="left:44%;top:15%">1</span><span class="tile-mark" style="left:56%;top:11%">2</span><span class="tile-mark" style="left:68%;top:35%">3</span></span>
           <span class="tile-idx">11</span>
           <span class="tile-meta">
             <span class="tile-title">Белая зима</span>
