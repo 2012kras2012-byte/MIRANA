@@ -886,18 +886,6 @@
       "created": "2026-12-05"
     },
     {
-      "id": 59,
-      "slug": "loshad-i-sani",
-      "title": "Лошадь и сани",
-      "desc": "",
-      "category": "novyj-god",
-      "file": "img/loshad-i-sani.webp",
-      "new": false,
-      "active": true,
-      "uses": 0,
-      "created": "2026-12-05"
-    },
-    {
       "id": 60,
       "slug": "loshad-i-grinch",
       "title": "Лошадь и Гринч",
