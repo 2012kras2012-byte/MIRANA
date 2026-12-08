@@ -23,10 +23,10 @@
 <meta name="twitter:title" content="Нейрофотосессия по вашему фото — MIRANA">
 <meta name="twitter:description" content="Одно селфи — и готовый портрет в выбранном образе. В образе, но с вашим лицом. От 26 ₽ за фотографию.">
 <meta name="twitter:image" content="https://2012kras2012-byte.github.io/MIRANA/img/brand/og-1200x630.png">
-<link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
-<link rel="icon" href="img/brand/icon-512.png" sizes="512x512">
-<link rel="icon" href="img/brand/favicon-32.png" sizes="32x32">
-<link rel="icon" href="img/brand/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="img/brand/apple-touch-square.png">
+<link rel="icon" href="img/brand/icon-512-square.png" sizes="512x512">
+<link rel="icon" href="img/brand/favicon-32-square.png" sizes="32x32">
+<link rel="icon" href="img/brand/favicon-square.ico" sizes="any">
 
 <style>
 /* ==========================================================================
@@ -1061,9 +1061,16 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 }
 
   img.brand-mark{
-    width:34px;height:34px;border-radius:50%;background:none;object-fit:cover;flex:none;
-    border:1px solid rgba(201,168,106,.55);
-    box-shadow:0 0 14px rgba(201,168,106,.32);
+    width:50px;height:50px;border-radius:12px;background:none;object-fit:cover;flex:none;
+    box-shadow:0 6px 18px rgba(0,0,0,.45);
+  }
+  .brand-name{font-size:19px;letter-spacing:.3em}
+  .brand-sub{font-size:10.5px;letter-spacing:.2em}
+  .brand{gap:14px}
+  @media (max-width:560px){
+    img.brand-mark{width:42px;height:42px;border-radius:10px}
+    .brand-name{font-size:16px}
+    .brand-sub{font-size:9.5px}
   }
   @media (max-width:560px){ img.brand-mark{width:30px;height:30px} }
 </style>
@@ -1091,7 +1098,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 <header class="header" id="header">
   <div class="wrap header-in">
     <a class="brand" href="#top" aria-label="MIRANA — нейро фотостудия">
-      <img class="brand-mark" src="img/brand/mark-256.png" alt="" width="34" height="34" loading="lazy" decoding="async">
+      <img class="brand-mark" src="img/brand/mark-square-256.png" alt="" width="34" height="34" loading="lazy" decoding="async">
       <span class="brand-text">
         <span class="brand-name">Mirana</span>
         <span class="brand-sub">нейро фотостудия</span>
@@ -1121,7 +1128,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
   <div class="menu-panel" role="dialog" aria-modal="true" aria-label="Меню">
     <div class="menu-head">
       <span class="brand">
-        <img class="brand-mark" src="img/brand/mark-256.png" alt="" width="34" height="34" loading="lazy" decoding="async">
+        <img class="brand-mark" src="img/brand/mark-square-256.png" alt="" width="34" height="34" loading="lazy" decoding="async">
         <span class="brand-text">
           <span class="brand-name">Mirana</span>
           <span class="brand-sub">нейро фотостудия</span>
@@ -2914,7 +2921,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="brand" href="#top">
-          <img class="brand-mark" src="img/brand/mark-256.png" alt="" width="34" height="34" loading="lazy" decoding="async">
+          <img class="brand-mark" src="img/brand/mark-square-256.png" alt="" width="34" height="34" loading="lazy" decoding="async">
           <span class="brand-text">
             <span class="brand-name">Mirana</span>
             <span class="brand-sub">нейро фотостудия</span>
