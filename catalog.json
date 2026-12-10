@@ -1820,6 +1820,767 @@
           47
         ]
       ]
+    },
+    {
+      "id": 116,
+      "slug": "zimnyaya-para",
+      "title": "Зимняя пара",
+      "desc": "Пара в снегу у ели — тёплый зимний портрет вдвоём.",
+      "category": "vzroslye",
+      "file": "img/zimnyaya-para.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 2,
+      "points": [
+        [
+          40,
+          22
+        ],
+        [
+          58,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 117,
+      "slug": "vdvoem-v-snegu",
+      "title": "Вдвоём в снегу",
+      "desc": "Крупный кадр пары в шапках и шарфах.",
+      "category": "vzroslye",
+      "file": "img/vdvoem-v-snegu.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 2,
+      "points": [
+        [
+          38,
+          26
+        ],
+        [
+          62,
+          28
+        ]
+      ]
+    },
+    {
+      "id": 118,
+      "slug": "olen-v-serdtse",
+      "title": "Олень в сердце",
+      "desc": "Ребёнок и северный олень в снежном сердце.",
+      "category": "novyj-god",
+      "file": "img/olen-v-serdtse.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          38,
+          26
+        ]
+      ]
+    },
+    {
+      "id": 119,
+      "slug": "poezd-u-elki",
+      "title": "Поезд у ёлки",
+      "desc": "Девочка с игрушечным поездом, ёлка и козлёнок.",
+      "category": "novyj-god",
+      "file": "img/poezd-u-elki.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          44,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 120,
+      "slug": "otkrytka-s-ovechkoj",
+      "title": "Открытка: с овечкой",
+      "desc": "Готовая открытка «С Новым годом!» — женщина с овечкой.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-s-ovechkoj.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          46,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 121,
+      "slug": "otkrytka-2027-s-yagnenkom",
+      "title": "Открытка: 2027 с ягнёнком",
+      "desc": "Готовая открытка «С Новым 2027 годом!» — девочка с ягнёнком.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-2027-s-yagnenkom.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          44,
+          20
+        ]
+      ]
+    },
+    {
+      "id": 122,
+      "slug": "otkrytka-malchik-s-yagnenkom",
+      "title": "Открытка: мальчик с ягнёнком",
+      "desc": "Готовая открытка — мальчик в шубе с ягнёнком.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-malchik-s-yagnenkom.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          38,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 123,
+      "slug": "malchik-i-kozlenok",
+      "title": "Мальчик и козлёнок",
+      "desc": "Мальчик с леденцом и козлёнок у ёлки.",
+      "category": "novyj-god",
+      "file": "img/malchik-i-kozlenok.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          38,
+          30
+        ]
+      ]
+    },
+    {
+      "id": 124,
+      "slug": "apelsinovaya-zima",
+      "title": "Апельсиновая зима",
+      "desc": "Девочка с апельсиновой сумкой в снегу.",
+      "category": "deti",
+      "file": "img/apelsinovaya-zima.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          44,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 125,
+      "slug": "shampanskoe-i-2027",
+      "title": "Шампанское и 2027",
+      "desc": "Бокал, огни «2027» и меховой образ.",
+      "category": "vzroslye",
+      "file": "img/shampanskoe-i-2027.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          44,
+          20
+        ]
+      ]
+    },
+    {
+      "id": 126,
+      "slug": "obnimaya-kozlenka",
+      "title": "Обнимая козлёнка",
+      "desc": "Женщина обнимает козу, надпись «2027».",
+      "category": "novyj-god",
+      "file": "img/obnimaya-kozlenka.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          44,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 127,
+      "slug": "otkrytka-schastlivogo-2027",
+      "title": "Открытка: счастливого 2027",
+      "desc": "Готовая открытка «Счастливого 2027 года!» — пара с козлёнком.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-schastlivogo-2027.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 2,
+      "points": [
+        [
+          36,
+          24
+        ],
+        [
+          60,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 128,
+      "slug": "otkrytka-para-s-belkami",
+      "title": "Открытка: пара с белками",
+      "desc": "Готовая открытка «С Новым годом!» — пара в шубах с белками.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-para-s-belkami.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 2,
+      "points": [
+        [
+          36,
+          26
+        ],
+        [
+          58,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 129,
+      "slug": "otkrytka-zajcy-i-belka",
+      "title": "Открытка: зайцы и белка",
+      "desc": "Готовая открытка «С Новым годом!» — женщина с зайцами и белкой.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-zajcy-i-belka.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          50,
+          26
+        ]
+      ]
+    },
+    {
+      "id": 130,
+      "slug": "otkrytka-lyzhnica",
+      "title": "Открытка: лыжница",
+      "desc": "Готовая открытка «С Новым годом!» — лыжница с собакой.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-lyzhnica.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          46,
+          16
+        ]
+      ]
+    },
+    {
+      "id": 131,
+      "slug": "otkrytka-lyzhnik",
+      "title": "Открытка: лыжник",
+      "desc": "Готовая открытка «С Новым годом!» — лыжник с собакой.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-lyzhnik.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          46,
+          16
+        ]
+      ]
+    },
+    {
+      "id": 132,
+      "slug": "devochka-s-2027",
+      "title": "Девочка с 2027",
+      "desc": "Очки «2027», красный фон и подарки.",
+      "category": "deti",
+      "file": "img/devochka-s-2027.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          46,
+          26
+        ]
+      ]
+    },
+    {
+      "id": 133,
+      "slug": "muzhchina-i-krasnaya-mashina",
+      "title": "Мужчина и красная машина",
+      "desc": "Мужчина в пальто у красной машины с подарками.",
+      "category": "vzroslye",
+      "file": "img/muzhchina-i-krasnaya-mashina.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          44,
+          16
+        ]
+      ]
+    },
+    {
+      "id": 134,
+      "slug": "belyj-meh",
+      "title": "Белый мех",
+      "desc": "Девочка в белой шубе у ёлки с шарами.",
+      "category": "deti",
+      "file": "img/belyj-meh.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          44,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 135,
+      "slug": "malchik-u-kamina",
+      "title": "Мальчик у камина",
+      "desc": "Мальчик на стремянке среди венков и ёлок.",
+      "category": "deti",
+      "file": "img/malchik-u-kamina.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          46,
+          20
+        ]
+      ]
+    },
+    {
+      "id": 136,
+      "slug": "s-grinchem",
+      "title": "С Гринчем",
+      "desc": "Женщина в шапке рядом с Гринчем.",
+      "category": "elka",
+      "file": "img/s-grinchem.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          56,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 137,
+      "slug": "u-zasnezhennoj-eli",
+      "title": "У заснеженной ели",
+      "desc": "Женщина у заснеженной ели, мягкий свет.",
+      "category": "elka",
+      "file": "img/u-zasnezhennoj-eli.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          44,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 138,
+      "slug": "severnoe-siyanie",
+      "title": "Северное сияние",
+      "desc": "Меховая шапка и северное сияние на фоне.",
+      "category": "vzroslye",
+      "file": "img/severnoe-siyanie.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          46,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 139,
+      "slug": "belyj-len-i-yagody",
+      "title": "Белый лён и ягоды",
+      "desc": "Белое кружево и красные ягоды в снегу.",
+      "category": "vzroslye",
+      "file": "img/belyj-len-i-yagody.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          46,
+          20
+        ]
+      ]
+    },
+    {
+      "id": 140,
+      "slug": "snegovik-i-palto",
+      "title": "Снеговик и пальто",
+      "desc": "Женщина в розовом пальто со снеговиком.",
+      "category": "newyear",
+      "file": "img/snegovik-i-palto.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          56,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 141,
+      "slug": "krasnye-yagody",
+      "title": "Красные ягоды",
+      "desc": "Крупный портрет с ягодами и снегом.",
+      "category": "vzroslye",
+      "file": "img/krasnye-yagody.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          48,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 142,
+      "slug": "zimnee-yabloko",
+      "title": "Зимнее яблоко",
+      "desc": "Крупный кадр: розовое яблоко в снегу.",
+      "category": "vzroslye",
+      "file": "img/zimnee-yabloko.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          48,
+          26
+        ]
+      ]
+    },
+    {
+      "id": 143,
+      "slug": "inej-na-lice",
+      "title": "Иней на лице",
+      "desc": "Макро-портрет с инеем на ресницах.",
+      "category": "vzroslye",
+      "file": "img/inej-na-lice.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          50,
+          34
+        ]
+      ]
+    },
+    {
+      "id": 144,
+      "slug": "dve-podrugi-i-snegovik",
+      "title": "Две подруги и снеговик",
+      "desc": "Две женщины обнимают снеговика.",
+      "category": "vzroslye",
+      "file": "img/dve-podrugi-i-snegovik.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 2,
+      "points": [
+        [
+          34,
+          22
+        ],
+        [
+          46,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 145,
+      "slug": "bokal-i-shapka",
+      "title": "Бокал и шапка",
+      "desc": "Шампанское, ёлка и новогодняя шапка.",
+      "category": "vzroslye",
+      "file": "img/bokal-i-shapka.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          46,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 146,
+      "slug": "zoloto-i-2027",
+      "title": "Золото и 2027",
+      "desc": "Золотое платье на фоне огней «2027».",
+      "category": "vzroslye",
+      "file": "img/zoloto-i-2027.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          46,
+          20
+        ]
+      ]
+    },
+    {
+      "id": 147,
+      "slug": "elka-s-podarkami",
+      "title": "Ёлка с подарками",
+      "desc": "Платье-ёлка, мешок с подарками и Санта.",
+      "category": "elka",
+      "file": "img/elka-s-podarkami.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          40,
+          16
+        ]
+      ]
+    },
+    {
+      "id": 148,
+      "slug": "krasnoe-plate-i-venok",
+      "title": "Красное платье и венок",
+      "desc": "Красное платье и светящийся венок.",
+      "category": "elka",
+      "file": "img/krasnoe-plate-i-venok.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          46,
+          16
+        ]
+      ]
+    },
+    {
+      "id": 149,
+      "slug": "venok-na-golove",
+      "title": "Венок на голове",
+      "desc": "Венок из хвои и гирлянды, тёмный кадр.",
+      "category": "elka",
+      "file": "img/venok-na-golove.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          40,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 150,
+      "slug": "krasnyj-barhat-u-elki",
+      "title": "Красный бархат у ёлки",
+      "desc": "Бархатное платье, жемчуг и ёлочные шары.",
+      "category": "vzroslye",
+      "file": "img/krasnyj-barhat-u-elki.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          44,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 151,
+      "slug": "snezhnyj-dvorec",
+      "title": "Снежный дворец",
+      "desc": "Шуба и кокошник на фоне снежного дворца.",
+      "category": "newyear",
+      "file": "img/snezhnyj-dvorec.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          46,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 152,
+      "slug": "s-vetkami-eli",
+      "title": "С ветками ели",
+      "desc": "Женщина с букетом еловых веток в снегу.",
+      "category": "elka",
+      "file": "img/s-vetkami-eli.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          44,
+          18
+        ]
+      ]
+    },
+    {
+      "id": 153,
+      "slug": "krasnoe-pero",
+      "title": "Красное перо",
+      "desc": "Красный мех, перья и украшения.",
+      "category": "vzroslye",
+      "file": "img/krasnoe-pero.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          48,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 154,
+      "slug": "girlyanda-i-vyazanyj-sviter",
+      "title": "Гирлянда и вязаный свитер",
+      "desc": "Тёплый свитер в свете гирлянды.",
+      "category": "elka",
+      "file": "img/girlyanda-i-vyazanyj-sviter.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          48,
+          26
+        ]
+      ]
     }
   ]
 }
