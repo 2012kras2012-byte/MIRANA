@@ -41,6 +41,11 @@
       "id": "elka",
       "title": "Ёлка",
       "desc": "Взрослые образы: ёлка, банты, Гринч, бенгальские огни."
+    },
+    {
+      "id": "otkrytki",
+      "title": "Открытки",
+      "desc": "Готовые открытки с подписью: «С Новым годом!», «Любимой бабушке!»"
     }
   ],
   "items": [
@@ -1615,6 +1620,204 @@
         [
           51,
           49
+        ]
+      ]
+    },
+    {
+      "id": 106,
+      "slug": "serebro-i-hvoya",
+      "title": "Серебро и хвоя",
+      "desc": "Серебряное платье у живой ели — взрослый праздничный портрет.",
+      "category": "elka",
+      "file": "img/serebro-i-hvoya.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-10",
+      "people": 1,
+      "points": [
+        [
+          47,
+          30
+        ]
+      ]
+    },
+    {
+      "id": 107,
+      "slug": "vecher-u-elki",
+      "title": "Вечер у ёлки",
+      "desc": "Вечерний свет, гирлянды и золото — для тех, кто любит нарядно.",
+      "category": "elka",
+      "file": "img/vecher-u-elki.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-10",
+      "people": 1,
+      "points": [
+        [
+          43,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 108,
+      "slug": "zimniy-les",
+      "title": "Зимний лес",
+      "desc": "Платок, корзина с хвоей и снег — тихая зимняя сказка.",
+      "category": "elka",
+      "file": "img/zimniy-les.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-10",
+      "people": 1,
+      "points": [
+        [
+          52,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 109,
+      "slug": "kozlenok-i-novyj-god",
+      "title": "Козлёнок и Новый год",
+      "desc": "Кадр с животным: козлёнок на руках и красное пальто.",
+      "category": "novyj-god",
+      "file": "img/kozlenok-i-novyj-god.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-10",
+      "people": 1,
+      "points": [
+        [
+          46,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 110,
+      "slug": "rozovaya-zima",
+      "title": "Розовая зима",
+      "desc": "Пуховик, карамель и снег — мягкий зимний портрет.",
+      "category": "vzroslye",
+      "file": "img/rozovaya-zima.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-10",
+      "people": 1,
+      "points": [
+        [
+          52,
+          28
+        ]
+      ]
+    },
+    {
+      "id": 111,
+      "slug": "krasnyj-barhat",
+      "title": "Красный бархат",
+      "desc": "Красный фон, мех и бархат — яркий праздничный портрет.",
+      "category": "vzroslye",
+      "file": "img/krasnyj-barhat.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-10",
+      "people": 1,
+      "points": [
+        [
+          52,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 112,
+      "slug": "otkrytka-lyubimoj-babushke",
+      "title": "Открытка: любимой бабушке",
+      "desc": "Готовая открытка с подписью — мама и двое детей.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-lyubimoj-babushke.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-10",
+      "people": 3,
+      "points": [
+        [
+          31,
+          42
+        ],
+        [
+          58,
+          28
+        ],
+        [
+          49,
+          63
+        ]
+      ]
+    },
+    {
+      "id": 113,
+      "slug": "otkrytka-teplyj-vecher",
+      "title": "Открытка: тёплый вечер",
+      "desc": "Готовая открытка «С Новым годом!» — тёплый вязаный образ.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-teplyj-vecher.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-10",
+      "people": 1,
+      "points": [
+        [
+          33,
+          42
+        ]
+      ]
+    },
+    {
+      "id": 114,
+      "slug": "otkrytka-zimniy-malchik",
+      "title": "Открытка: зимний мальчик",
+      "desc": "Готовая открытка «С Новым годом!» — детский зимний портрет.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-zimniy-malchik.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-10",
+      "people": 1,
+      "points": [
+        [
+          46,
+          40
+        ]
+      ]
+    },
+    {
+      "id": 115,
+      "slug": "otkrytka-2027",
+      "title": "Открытка: Новый 2027",
+      "desc": "Готовая открытка «С Новым 2027 годом!» — женский образ в меху.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-2027.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-10",
+      "people": 1,
+      "points": [
+        [
+          48,
+          47
         ]
       ]
     }
