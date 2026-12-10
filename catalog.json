@@ -2581,6 +2581,25 @@
           26
         ]
       ]
+    },
+    {
+      "id": 155,
+      "slug": "plate-elka-s-sharami",
+      "title": "Платье-ёлка с шарами",
+      "desc": "Платье из еловых ветвей с шарами — тёмный фон и рыжий свет.",
+      "category": "elka",
+      "file": "img/plate-elka-s-sharami.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-11",
+      "people": 1,
+      "points": [
+        [
+          46,
+          16
+        ]
+      ]
     }
   ]
 }
