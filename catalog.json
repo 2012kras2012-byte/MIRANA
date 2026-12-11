@@ -2372,23 +2372,19 @@
     {
       "id": 144,
       "slug": "dve-podrugi-i-snegovik",
-      "title": "Две подруги и снеговик",
-      "desc": "Две женщины обнимают снеговика.",
+      "title": "Обнимая снеговика",
+      "desc": "Тёплое пальто, снег и снеговик — уютный зимний кадр для одного человека.",
       "category": "vzroslye",
       "file": "img/dve-podrugi-i-snegovik.webp",
       "new": true,
       "active": true,
       "uses": 0,
       "created": "2026-12-11",
-      "people": 2,
+      "people": 1,
       "points": [
         [
-          34,
-          22
-        ],
-        [
-          46,
-          24
+          30,
+          20
         ]
       ]
     },
