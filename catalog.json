@@ -2596,6 +2596,360 @@
           16
         ]
       ]
+    },
+    {
+      "id": 156,
+      "slug": "krasnyj-shar",
+      "title": "Ёлочный шар",
+      "desc": "Девочка с красным шаром у ёлки.",
+      "category": "deti",
+      "file": "img/krasnyj-shar.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          50,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 157,
+      "slug": "devochka-s-zajcem",
+      "title": "Девочка с зайцем",
+      "desc": "Вязаный костюм, заяц и подарки.",
+      "category": "deti",
+      "file": "img/devochka-s-zajcem.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          46,
+          20
+        ]
+      ]
+    },
+    {
+      "id": 158,
+      "slug": "ochki-2027",
+      "title": "Очки 2027",
+      "desc": "Девочка в очках «2027» под ёлкой.",
+      "category": "deti",
+      "file": "img/ochki-2027.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          48,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 159,
+      "slug": "malchik-na-share",
+      "title": "Мальчик на шаре",
+      "desc": "Мальчик в красном свитере на ёлочном шаре.",
+      "category": "deti",
+      "file": "img/malchik-na-share.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          48,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 160,
+      "slug": "tri-shchenka",
+      "title": "Три щенка",
+      "desc": "Мальчик и трое щенков в новогодних костюмах.",
+      "category": "deti",
+      "file": "img/tri-shchenka.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          46,
+          20
+        ]
+      ]
+    },
+    {
+      "id": 161,
+      "slug": "mishka-i-podarki",
+      "title": "Мишка и подарки",
+      "desc": "Двое детей и большой плюшевый медведь.",
+      "category": "deti",
+      "file": "img/mishka-i-podarki.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 2,
+      "points": [
+        [
+          40,
+          26
+        ],
+        [
+          58,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 162,
+      "slug": "shchenok-pozharnyj",
+      "title": "Щенок-пожарный",
+      "desc": "Мальчик и щенок в пожарной каске.",
+      "category": "deti",
+      "file": "img/shchenok-pozharnyj.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          52,
+          32
+        ]
+      ]
+    },
+    {
+      "id": 163,
+      "slug": "plyushevaya-kompaniya",
+      "title": "Плюшевая компания",
+      "desc": "Малыш в красном и мягкие игрушки.",
+      "category": "deti",
+      "file": "img/plyushevaya-kompaniya.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          48,
+          30
+        ]
+      ]
+    },
+    {
+      "id": 164,
+      "slug": "zimnyaya-ulica",
+      "title": "Зимняя улица",
+      "desc": "Мальчик в красной куртке на заснеженной улице.",
+      "category": "deti",
+      "file": "img/zimnyaya-ulica.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          48,
+          20
+        ]
+      ]
+    },
+    {
+      "id": 165,
+      "slug": "novogodnie-geroi",
+      "title": "Новогодние герои",
+      "desc": "Мальчик в костюме и сказочные персонажи.",
+      "category": "deti",
+      "file": "img/novogodnie-geroi.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          48,
+          28
+        ]
+      ]
+    },
+    {
+      "id": 166,
+      "slug": "plyushevyj-zoopark",
+      "title": "Плюшевый зоопарк",
+      "desc": "Малыш с игрушками у ёлки.",
+      "category": "deti",
+      "file": "img/plyushevyj-zoopark.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          46,
+          32
+        ]
+      ]
+    },
+    {
+      "id": 167,
+      "slug": "kozlenok-i-podarki",
+      "title": "Козлёнок и подарки",
+      "desc": "Девочка в красном платье и козлёнок.",
+      "category": "novyj-god",
+      "file": "img/kozlenok-i-podarki.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          40,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 168,
+      "slug": "snezhnaya-princessa",
+      "title": "Снежная принцесса",
+      "desc": "Белое платье и кокошник у ёлки.",
+      "category": "deti",
+      "file": "img/snezhnaya-princessa.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          44,
+          20
+        ]
+      ]
+    },
+    {
+      "id": 169,
+      "slug": "malysh-i-obezyanka",
+      "title": "Малыш и обезьянка",
+      "desc": "Мальчик с плюшевой обезьянкой и игрушкой.",
+      "category": "deti",
+      "file": "img/malysh-i-obezyanka.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          50,
+          30
+        ]
+      ]
+    },
+    {
+      "id": 170,
+      "slug": "novogodnee-pismo",
+      "title": "Новогоднее письмо",
+      "desc": "Девочка в белом платье с письмом.",
+      "category": "deti",
+      "file": "img/novogodnee-pismo.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          46,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 171,
+      "slug": "muzhchina-v-sanyah",
+      "title": "Мужчина в санях",
+      "desc": "Взрослый мужчина в санях у ёлки.",
+      "category": "vzroslye",
+      "file": "img/muzhchina-v-sanyah.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          50,
+          20
+        ]
+      ]
+    },
+    {
+      "id": 172,
+      "slug": "mama-i-dvoe-detej",
+      "title": "Мама и двое детей",
+      "desc": "Мама и двое детей в новогодних костюмах.",
+      "category": "semya",
+      "file": "img/mama-i-dvoe-detej.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 3,
+      "points": [
+        [
+          34,
+          28
+        ],
+        [
+          52,
+          26
+        ],
+        [
+          66,
+          24
+        ]
+      ]
+    },
+    {
+      "id": 173,
+      "slug": "para-s-sobakoy",
+      "title": "Пара с собакой",
+      "desc": "Пара с собакой и гирляндой, надпись «2027».",
+      "category": "vzroslye",
+      "file": "img/para-s-sobakoy.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-15",
+      "people": 1,
+      "points": [
+        [
+          40,
+          44
+        ]
+      ]
     }
   ]
 }
