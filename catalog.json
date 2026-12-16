@@ -46,6 +46,11 @@
       "id": "otkrytki",
       "title": "Открытки",
       "desc": "Готовые открытки с подписью: «С Новым годом!», «Любимой бабушке!»"
+    },
+    {
+      "id": "kalendari",
+      "title": "Календари",
+      "desc": "Готовые календари на 2027 год с вашим лицом."
     }
   ],
   "items": [
@@ -2746,6 +2751,231 @@
         [
           50,
           20
+        ]
+      ]
+    },
+    {
+      "id": 172,
+      "slug": "kalendar-malysh-i-mishka",
+      "title": "Календарь: малыш и мишка",
+      "desc": "Календарь на 2027 год: малыш в голубом свитере и плюшевый мишка.",
+      "category": "kalendari",
+      "file": "img/kalendar-malysh-i-mishka.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-16",
+      "people": 1,
+      "points": [
+        [
+          40,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 173,
+      "slug": "kalendar-zolotoj-vecher",
+      "title": "Календарь: золотой вечер",
+      "desc": "Календарь на 2027 год: золотое платье и бокал шампанского.",
+      "category": "kalendari",
+      "file": "img/kalendar-zolotoj-vecher.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-16",
+      "people": 1,
+      "points": [
+        [
+          54,
+          13
+        ]
+      ]
+    },
+    {
+      "id": 174,
+      "slug": "kalendar-v-ramkah",
+      "title": "Календарь: в рамках",
+      "desc": "Календарь на 2027 год: портреты в золочёных рамках и часы.",
+      "category": "kalendari",
+      "file": "img/kalendar-v-ramkah.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-16",
+      "people": 1,
+      "points": [
+        [
+          44,
+          11
+        ]
+      ]
+    },
+    {
+      "id": 175,
+      "slug": "kalendar-santa-i-ledi",
+      "title": "Календарь: Санта и леди",
+      "desc": "Календарь на 2027 год: Санта и леди в изумрудном платье.",
+      "category": "kalendari",
+      "file": "img/kalendar-santa-i-ledi.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-16",
+      "people": 1,
+      "points": [
+        [
+          48,
+          33
+        ]
+      ]
+    },
+    {
+      "id": 176,
+      "slug": "kalendar-v-kresle",
+      "title": "Календарь: в кресле у ёлки",
+      "desc": "Календарь на 2027 год: девочка в белом платье в кресле.",
+      "category": "kalendari",
+      "file": "img/kalendar-v-kresle.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-16",
+      "people": 1,
+      "points": [
+        [
+          40,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 177,
+      "slug": "kalendar-sneznaya-devochka",
+      "title": "Календарь: снежная девочка",
+      "desc": "Календарь на 2027 год: розовая шапка, шарф и цифры из еловых веток.",
+      "category": "kalendari",
+      "file": "img/kalendar-sneznaya-devochka.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-16",
+      "people": 1,
+      "points": [
+        [
+          40,
+          25
+        ]
+      ]
+    },
+    {
+      "id": 178,
+      "slug": "kalendar-malysh-u-okna",
+      "title": "Календарь: малыш у окна",
+      "desc": "Календарь на 2027 год: малыш в голубом свитере и зимнее окно.",
+      "category": "kalendari",
+      "file": "img/kalendar-malysh-u-okna.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-16",
+      "people": 1,
+      "points": [
+        [
+          42,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 179,
+      "slug": "kalendar-s-yagnenkom",
+      "title": "Календарь: девочка с ягнёнком",
+      "desc": "Календарь на 2027 год: девочка с ягнёнком в красном банте.",
+      "category": "kalendari",
+      "file": "img/kalendar-s-yagnenkom.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-16",
+      "people": 1,
+      "points": [
+        [
+          38,
+          14
+        ]
+      ]
+    },
+    {
+      "id": 180,
+      "slug": "kalendar-semya",
+      "title": "Календарь: семья",
+      "desc": "Календарь на 2027 год: мама, папа и сын в зимнем лесу.",
+      "category": "kalendari",
+      "file": "img/kalendar-semya.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-16",
+      "people": 3,
+      "points": [
+        [
+          26,
+          26
+        ],
+        [
+          60,
+          24
+        ],
+        [
+          42,
+          35
+        ]
+      ]
+    },
+    {
+      "id": 181,
+      "slug": "kalendar-semya-v-snegu",
+      "title": "Календарь: счастливая семья",
+      "desc": "Календарь на 2027 год: семья в снежном лесу.",
+      "category": "kalendari",
+      "file": "img/kalendar-semya-v-snegu.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-16",
+      "people": 3,
+      "points": [
+        [
+          38,
+          20
+        ],
+        [
+          57,
+          22
+        ],
+        [
+          40,
+          32
+        ]
+      ]
+    },
+    {
+      "id": 182,
+      "slug": "novogodnij-malchik",
+      "title": "Новогодний мальчик",
+      "desc": "Мальчик у ёлки, в глубине — Гринч в красном колпаке.",
+      "category": "deti",
+      "file": "img/novogodnij-malchik.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-16",
+      "people": 1,
+      "points": [
+        [
+          60,
+          42
         ]
       ]
     }
