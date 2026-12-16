@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Единый каталог образов. Сайт собирает из него галерею, бот — галерею в Mini App и шаблоны для генерации. Правится скриптом scripts/catalog.py или руками.",
   "categories": [
     {
@@ -51,6 +51,11 @@
       "id": "vyazanye",
       "title": "Вязаные",
       "desc": "Любое ваше фото превращается в вязаную картину."
+    },
+    {
+      "id": "birthday",
+      "title": "День рождения",
+      "desc": "Торты, шары, свечи и праздничный блеск — портреты ко дню рождения."
     }
   ],
   "items": [
@@ -2808,6 +2813,605 @@
         [
           50,
           25
+        ]
+      ]
+    },
+    {
+      "id": 176,
+      "slug": "made-in-1998",
+      "title": "Made in 1998",
+      "desc": "Шары «Made in 1998», торт со свечами и винтажные игрушки.",
+      "category": "birthday",
+      "file": "img/made-in-1998.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          53,
+          56
+        ]
+      ]
+    },
+    {
+      "id": 177,
+      "slug": "1998-so-svechami",
+      "title": "1998: со свечами",
+      "desc": "Девушка с белым тортом на фоне шаров «Made in 1998» и плюшевых игрушек.",
+      "category": "birthday",
+      "file": "img/1998-so-svechami.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          50,
+          38
+        ]
+      ]
+    },
+    {
+      "id": 178,
+      "slug": "koroleva-vechera",
+      "title": "Королева вечера",
+      "desc": "Белое кружевное платье, тиара и жемчужное колье.",
+      "category": "birthday",
+      "file": "img/koroleva-vechera.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          47,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 179,
+      "slug": "37-i-krasnye-rozy",
+      "title": "37 и красные розы",
+      "desc": "Красное платье, огромный букет роз и свечи «37».",
+      "category": "birthday",
+      "file": "img/37-i-krasnye-rozy.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          59,
+          37
+        ]
+      ]
+    },
+    {
+      "id": 180,
+      "slug": "zagadaj-zhelanie",
+      "title": "Загадай желание",
+      "desc": "Золотистые блёстки, свечи и кадр крупным планом.",
+      "category": "birthday",
+      "file": "img/zagadaj-zhelanie.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          52,
+          33
+        ]
+      ]
+    },
+    {
+      "id": 181,
+      "slug": "belyj-tort-i-zhemchug",
+      "title": "Белый торт и жемчуг",
+      "desc": "Белый костюм, жемчужные бусы и торт со свечой.",
+      "category": "birthday",
+      "file": "img/belyj-tort-i-zhemchug.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          61,
+          31
+        ]
+      ]
+    },
+    {
+      "id": 182,
+      "slug": "svecha-v-torte",
+      "title": "Свеча в торте",
+      "desc": "Крупный план: торт с короной, блёстки и зажжённая свеча.",
+      "category": "birthday",
+      "file": "img/svecha-v-torte.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          48,
+          37
+        ]
+      ]
+    },
+    {
+      "id": 183,
+      "slug": "belaya-koroleva",
+      "title": "Белая королева",
+      "desc": "Белый жакет с кристаллами, тиара и капкейк со свечой.",
+      "category": "birthday",
+      "file": "img/belaya-koroleva.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          46,
+          25
+        ]
+      ]
+    },
+    {
+      "id": 184,
+      "slug": "teplye-svechi",
+      "title": "Тёплые свечи",
+      "desc": "Кремовый наряд, блики свечей и тёплый свет.",
+      "category": "birthday",
+      "file": "img/teplye-svechi.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          41,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 185,
+      "slug": "pionovaya-koroleva",
+      "title": "Пионовая королева",
+      "desc": "Пышные пионы, локоны и нежное платье без бретелей.",
+      "category": "birthday",
+      "file": "img/pionovaya-koroleva.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          49,
+          34
+        ]
+      ]
+    },
+    {
+      "id": 186,
+      "slug": "rozovaya-dymka",
+      "title": "Розовая дымка",
+      "desc": "Платье из розового тюля, пионы и бирюзовый туман.",
+      "category": "birthday",
+      "file": "img/rozovaya-dymka.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          46,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 187,
+      "slug": "vesennyaya-koroleva",
+      "title": "Весенняя королева",
+      "desc": "Венок из роз и платье с объёмными цветами.",
+      "category": "birthday",
+      "file": "img/vesennyaya-koroleva.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          47,
+          27
+        ]
+      ]
+    },
+    {
+      "id": 188,
+      "slug": "cvety-v-volosah",
+      "title": "Цветы в волосах",
+      "desc": "Крупный портрет: розы в причёске и цветочные украшения.",
+      "category": "birthday",
+      "file": "img/cvety-v-volosah.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          51,
+          38
+        ]
+      ]
+    },
+    {
+      "id": 189,
+      "slug": "33-s-dnem-rozhdeniya",
+      "title": "33: с днём рождения",
+      "desc": "Мужчина с тортом «33» на фоне чёрно-золотых шаров.",
+      "category": "birthday",
+      "file": "img/33-s-dnem-rozhdeniya.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          60,
+          38
+        ]
+      ]
+    },
+    {
+      "id": 190,
+      "slug": "shestnadtsat",
+      "title": "Шестнадцать",
+      "desc": "Стильный костюм, очки и шары «16».",
+      "category": "birthday",
+      "file": "img/shestnadtsat.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          64,
+          13
+        ]
+      ]
+    },
+    {
+      "id": 191,
+      "slug": "sorok",
+      "title": "Сорок",
+      "desc": "Мужчина в синем жакете и золотые шары «40».",
+      "category": "birthday",
+      "file": "img/sorok.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          45,
+          42
+        ]
+      ]
+    },
+    {
+      "id": 192,
+      "slug": "prazdnik-v-mashine",
+      "title": "Праздник в машине",
+      "desc": "Мужчина в очках с пончиком и свечой в авто.",
+      "category": "birthday",
+      "file": "img/prazdnik-v-mashine.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          35,
+          37
+        ]
+      ]
+    },
+    {
+      "id": 193,
+      "slug": "bokal-i-tort",
+      "title": "Бокал и торт",
+      "desc": "Мужчина в смокинге с бокалом вина и тортом со свечой.",
+      "category": "birthday",
+      "file": "img/bokal-i-tort.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          48,
+          34
+        ]
+      ]
+    },
+    {
+      "id": 194,
+      "slug": "otets-i-syn",
+      "title": "Отец и сын",
+      "desc": "Студийный портрет: папа и сын в чёрных футболках.",
+      "category": "papa",
+      "file": "img/otets-i-syn.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 2,
+      "points": [
+        [
+          36,
+          37
+        ],
+        [
+          70,
+          56
+        ]
+      ]
+    },
+    {
+      "id": 195,
+      "slug": "na-zakorkah",
+      "title": "На закорках",
+      "desc": "Сын обнимает папу за плечи — нежный студийный кадр.",
+      "category": "papa",
+      "file": "img/na-zakorkah.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 2,
+      "points": [
+        [
+          40,
+          46
+        ],
+        [
+          58,
+          36
+        ]
+      ]
+    },
+    {
+      "id": 196,
+      "slug": "dvojnoj-portret",
+      "title": "Двойной портрет",
+      "desc": "Творческий коллаж: профиль отца и сына на одном портрете.",
+      "category": "papa",
+      "file": "img/dvojnoj-portret.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 2,
+      "points": [
+        [
+          34,
+          44
+        ],
+        [
+          76,
+          44
+        ]
+      ]
+    },
+    {
+      "id": 197,
+      "slug": "shcheka-k-shcheke",
+      "title": "Щека к щеке",
+      "desc": "Крупный план: отец и сын рядом, рука в руке.",
+      "category": "papa",
+      "file": "img/shcheka-k-shcheke.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 2,
+      "points": [
+        [
+          11,
+          46
+        ],
+        [
+          85,
+          43
+        ]
+      ]
+    },
+    {
+      "id": 198,
+      "slug": "na-papinyh-plechah",
+      "title": "На папиных плечах",
+      "desc": "Сын в оранжевой футболке сидит на плечах у папы.",
+      "category": "papa",
+      "file": "img/na-papinyh-plechah.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 2,
+      "points": [
+        [
+          44,
+          53
+        ],
+        [
+          46,
+          18
+        ]
+      ]
+    },
+    {
+      "id": 199,
+      "slug": "papa-i-dvoe-detej",
+      "title": "Папа и двое детей",
+      "desc": "Папа, дочка и сын — тёплый студийный портрет.",
+      "category": "semya",
+      "file": "img/papa-i-dvoe-detej.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 3,
+      "points": [
+        [
+          50,
+          31
+        ],
+        [
+          29,
+          47
+        ],
+        [
+          74,
+          49
+        ]
+      ]
+    },
+    {
+      "id": 200,
+      "slug": "troe-muzhchin",
+      "title": "Трое мужчин",
+      "desc": "Папа и два сына на прогулке в парке.",
+      "category": "semya",
+      "file": "img/troe-muzhchin.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 3,
+      "points": [
+        [
+          50,
+          27
+        ],
+        [
+          22,
+          44
+        ],
+        [
+          80,
+          48
+        ]
+      ]
+    },
+    {
+      "id": 201,
+      "slug": "mama-i-dvoe-synovej",
+      "title": "Мама и двое сыновей",
+      "desc": "Коллаж: мама с двумя сыновьями, нежные объятия.",
+      "category": "semya",
+      "file": "img/mama-i-dvoe-synovej.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 3,
+      "points": [
+        [
+          35,
+          33
+        ],
+        [
+          58,
+          48
+        ],
+        [
+          50,
+          69
+        ]
+      ]
+    },
+    {
+      "id": 202,
+      "slug": "mama-i-syn",
+      "title": "Мама и сын",
+      "desc": "Мама и сын в чёрных водолазках, тёплый студийный портрет.",
+      "category": "mama",
+      "file": "img/mama-i-syn.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 2,
+      "points": [
+        [
+          38,
+          56
+        ],
+        [
+          62,
+          28
+        ]
+      ]
+    },
+    {
+      "id": 203,
+      "slug": "devochka-s-pushistym-drugom",
+      "title": "Девочка с пушистым другом",
+      "desc": "Девочка в кремовой шапочке обнимает рыжего пса.",
+      "category": "deti",
+      "file": "img/devochka-s-pushistym-drugom.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          34,
+          40
+        ]
+      ]
+    },
+    {
+      "id": 204,
+      "slug": "serebryanaya-ledi",
+      "title": "Серебряная леди",
+      "desc": "Портрет седовласой женщины в кресле с цветами.",
+      "category": "vzroslye",
+      "file": "img/serebryanaya-ledi.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          53,
+          29
         ]
       ]
     }
