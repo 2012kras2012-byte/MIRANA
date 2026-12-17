@@ -61,6 +61,11 @@
       "id": "byuti",
       "title": "Бьюти",
       "desc": "Лаки, кисти, блёстки и глянцевый блеск — яркие бьюти-кадры."
+    },
+    {
+      "id": "kollazhi",
+      "title": "Коллажи",
+      "desc": "Один портрет дважды: кофе-коллаж, двойная экспозиция, журнальные сюжеты."
     }
   ],
   "items": [
@@ -3436,6 +3441,44 @@
         [
           48,
           34
+        ]
+      ]
+    },
+    {
+      "id": 206,
+      "slug": "utrennij-kofe",
+      "title": "Утренний кофе",
+      "desc": "Коллаж: одна женщина дважды — в кофейне и на стакане с надписью «Good Morning!».",
+      "category": "kollazhi",
+      "file": "img/utrennij-kofe.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          65,
+          23
+        ]
+      ]
+    },
+    {
+      "id": 207,
+      "slug": "biryuzyvoe-utro",
+      "title": "Бирюзовое утро",
+      "desc": "Коллаж: одна женщина дважды — в фиолетовом костюме и на бирюзовом стакане с «С добрым утром!».",
+      "category": "kollazhi",
+      "file": "img/biryuzyvoe-utro.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          69,
+          16
         ]
       ]
     }
