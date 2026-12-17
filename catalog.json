@@ -3481,6 +3481,25 @@
           16
         ]
       ]
+    },
+    {
+      "id": 208,
+      "slug": "vechernij-sketch",
+      "title": "Вечерний скетч",
+      "desc": "Двойная экспозиция: женщина в бежевом тренче на вечерней улице и её карандашный портрет.",
+      "category": "kollazhi",
+      "file": "img/vechernij-sketch.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-17",
+      "people": 1,
+      "points": [
+        [
+          62,
+          24
+        ]
+      ]
     }
   ]
 }
