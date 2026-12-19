@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "note": "Единый каталог образов. Сайт собирает из него галерею, бот — галерею в Mini App и шаблоны для генерации. Правится скриптом scripts/catalog.py или руками.",
   "categories": [
     {
@@ -66,6 +66,11 @@
       "id": "kollazhi",
       "title": "Коллажи",
       "desc": "Один портрет дважды: кофе-коллаж, двойная экспозиция, журнальные сюжеты."
+    },
+    {
+      "id": "podrugi",
+      "title": "Подруги",
+      "desc": "Два портрета в одном кадре: улыбки, объятия и шампанское."
     }
   ],
   "items": [
@@ -3517,6 +3522,550 @@
         [
           44,
           19
+        ]
+      ]
+    },
+    {
+      "id": 210,
+      "slug": "zolotye-iskry",
+      "title": "Золотые искры",
+      "desc": "Золотой расшитый жакет, бенгальские огни и улыбка в зеркале.",
+      "category": "elka",
+      "file": "img/zolotye-iskry.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          44,
+          31
+        ]
+      ]
+    },
+    {
+      "id": 211,
+      "slug": "zvezdnye-kacheli",
+      "title": "Звёздные качели",
+      "desc": "Зимний лес, светящиеся звёзды и качели с пушистыми ветвями.",
+      "category": "newyear",
+      "file": "img/zvezdnye-kacheli.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          48,
+          27
+        ]
+      ]
+    },
+    {
+      "id": 212,
+      "slug": "krasnye-perchatki",
+      "title": "Красные перчатки",
+      "desc": "Белая шляпа, алые губы и красные перчатки у лица.",
+      "category": "vzroslye",
+      "file": "img/krasnye-perchatki.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          52,
+          50
+        ]
+      ]
+    },
+    {
+      "id": 213,
+      "slug": "alye-rozy",
+      "title": "Алые розы",
+      "desc": "Белая кожаная куртка, красные жемчуга и букет алых роз.",
+      "category": "newyear",
+      "file": "img/alye-rozy.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          53,
+          21
+        ]
+      ]
+    },
+    {
+      "id": 214,
+      "slug": "zhemchuzhnaya-ledi",
+      "title": "Жемчужная леди",
+      "desc": "Чёрная шляпа с белыми цветами, жемчужное колье и белое платье.",
+      "category": "vzroslye",
+      "file": "img/zhemchuzhnaya-ledi.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          43,
+          38
+        ]
+      ]
+    },
+    {
+      "id": 215,
+      "slug": "zolotoj-podarok",
+      "title": "Золотой подарок",
+      "desc": "Белое платье, золотая коробка с подарком и тёплые огни.",
+      "category": "newyear",
+      "file": "img/zolotoj-podarok.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          48,
+          23
+        ]
+      ]
+    },
+    {
+      "id": 216,
+      "slug": "bant-na-snegu",
+      "title": "Бант на снегу",
+      "desc": "Огромный красный бант с блёстками на фоне чёрного неба и снега.",
+      "category": "elka",
+      "file": "img/bant-na-snegu.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          48,
+          17
+        ]
+      ]
+    },
+    {
+      "id": 217,
+      "slug": "zimnyaya-shalost",
+      "title": "Зимняя шалость",
+      "desc": "Иллюстрация: девушка в венке из ели и белый козлёнок показывают язычки.",
+      "category": "novyj-god",
+      "file": "img/zimnyaya-shalost.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          46,
+          35
+        ]
+      ]
+    },
+    {
+      "id": 218,
+      "slug": "zoloto-i-hvoya",
+      "title": "Золото и хвоя",
+      "desc": "Золотистая шубка, украшения и охапка заснеженных еловых ветвей.",
+      "category": "elka",
+      "file": "img/zoloto-i-hvoya.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          45,
+          19
+        ]
+      ]
+    },
+    {
+      "id": 219,
+      "slug": "siyanie-sharov",
+      "title": "Сияние шаров",
+      "desc": "Крупный план среди переливающихся новогодних шаров.",
+      "category": "newyear",
+      "file": "img/siyanie-sharov.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          48,
+          46
+        ]
+      ]
+    },
+    {
+      "id": 220,
+      "slug": "snezhinka-v-volosah",
+      "title": "Снежинка в волосах",
+      "desc": "Голубая шуба, снежинка в локонах и морозный свет.",
+      "category": "vzroslye",
+      "file": "img/snezhinka-v-volosah.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          42,
+          41
+        ]
+      ]
+    },
+    {
+      "id": 221,
+      "slug": "snezhnyaya-koroleva",
+      "title": "Снежная королева",
+      "desc": "Ледяная корона, белое кружево, две синие птицы и шахматный король.",
+      "category": "newyear",
+      "file": "img/snezhnyaya-koroleva.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          49,
+          35
+        ]
+      ]
+    },
+    {
+      "id": 222,
+      "slug": "zimnyaya-moskva",
+      "title": "Зимняя Москва",
+      "desc": "Розовая шуба и жемчужный кокошник на фоне собора Василия Блаженного.",
+      "category": "vzroslye",
+      "file": "img/zimnyaya-moskva.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          46,
+          32
+        ]
+      ]
+    },
+    {
+      "id": 223,
+      "slug": "zimnyaya-progulka",
+      "title": "Зимняя прогулка",
+      "desc": "Иллюстрация: девушка в вязаной шапке и красном шарфе с чашкой какао.",
+      "category": "newyear",
+      "file": "img/zimnyaya-progulka.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          51,
+          42
+        ]
+      ]
+    },
+    {
+      "id": 224,
+      "slug": "teplyj-vecher-s-kotom",
+      "title": "Тёплый вечер с котом",
+      "desc": "Иллюстрация: красный свитер, какао с зефиром, подарки и довольный кот.",
+      "category": "newyear",
+      "file": "img/teplyj-vecher-s-kotom.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          55,
+          29
+        ]
+      ]
+    },
+    {
+      "id": 225,
+      "slug": "dve-podrugi",
+      "title": "Две подруги",
+      "desc": "Брюнетка и блондинка крупным планом, щека к щеке.",
+      "category": "podrugi",
+      "file": "img/dve-podrugi.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 2,
+      "points": [
+        [
+          48,
+          30
+        ],
+        [
+          57,
+          67
+        ]
+      ]
+    },
+    {
+      "id": 226,
+      "slug": "shampanskoe-na-dvoih",
+      "title": "Шампанское на двоих",
+      "desc": "Две подруги с бокалами шампанского посылают воздушный поцелуй.",
+      "category": "podrugi",
+      "file": "img/shampanskoe-na-dvoih.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 2,
+      "points": [
+        [
+          39,
+          31
+        ],
+        [
+          62,
+          31
+        ]
+      ]
+    },
+    {
+      "id": 227,
+      "slug": "serdce-na-dvoih",
+      "title": "Сердце на двоих",
+      "desc": "Две подруги под снегопадом показывают сердце руками.",
+      "category": "podrugi",
+      "file": "img/serdce-na-dvoih.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 2,
+      "points": [
+        [
+          37,
+          39
+        ],
+        [
+          65,
+          37
+        ]
+      ]
+    },
+    {
+      "id": 228,
+      "slug": "kakao-pod-elkoj",
+      "title": "Какао под ёлкой",
+      "desc": "Кудрявая девушка с белой кружкой в свитшоте Merry Christmas у ёлки.",
+      "category": "elka",
+      "file": "img/kakao-pod-elkoj.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          50,
+          25
+        ]
+      ]
+    },
+    {
+      "id": 229,
+      "slug": "siyanie-v-zolote",
+      "title": "Сияние в золоте",
+      "desc": "Тёплый портрет у ёлки: золотые шары, хвоя и чёрное платье с блёстками.",
+      "category": "vzroslye",
+      "file": "img/siyanie-v-zolote.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          53,
+          29
+        ]
+      ]
+    },
+    {
+      "id": 230,
+      "slug": "krasnye-serdca",
+      "title": "Красные сердца",
+      "desc": "Чёрный костюм, воздушные шары-сердца и огромный букет роз.",
+      "category": "newyear",
+      "file": "img/krasnye-serdca.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          52,
+          28
+        ]
+      ]
+    },
+    {
+      "id": 231,
+      "slug": "2027-karamel",
+      "title": "2027: карамель",
+      "desc": "Красный жакет, гигантские леденцы и золотые шары «2027».",
+      "category": "newyear",
+      "file": "img/2027-karamel.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          42,
+          19
+        ]
+      ]
+    },
+    {
+      "id": 232,
+      "slug": "novyj-god-na-nosu",
+      "title": "Новый год на носу",
+      "desc": "Шёлковый халат, патчи под глазами и надпись «Новый год уже на носу!».",
+      "category": "newyear",
+      "file": "img/novyj-god-na-nosu.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          49,
+          41
+        ]
+      ]
+    },
+    {
+      "id": 233,
+      "slug": "bordovaya-zima",
+      "title": "Бордовая зима",
+      "desc": "Блондинка в бордовом жакете с блёстками на белом снегу.",
+      "category": "vzroslye",
+      "file": "img/bordovaya-zima.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          47,
+          22
+        ]
+      ]
+    },
+    {
+      "id": 234,
+      "slug": "grinch-v-pizhame",
+      "title": "Гринч в пижаме",
+      "desc": "Зелёный пушистый костюм Гринча, кружка с какао и ёлка за окном.",
+      "category": "elka",
+      "file": "img/grinch-v-pizhame.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          48,
+          40
+        ]
+      ]
+    },
+    {
+      "id": 235,
+      "slug": "zimnij-buket",
+      "title": "Зимний букет",
+      "desc": "Красное платье и букет из хвои, алых ягод и золотых шаров.",
+      "category": "elka",
+      "file": "img/zimnij-buket.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          55,
+          23
+        ]
+      ]
+    },
+    {
+      "id": 236,
+      "slug": "babushkin-albom",
+      "title": "Бабушкин альбом",
+      "desc": "Винтажный сепийный портрет: высокий пучок, кружево и жемчужная брошь.",
+      "category": "vzroslye",
+      "file": "img/babushkin-albom.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          49,
+          39
+        ]
+      ]
+    },
+    {
+      "id": 237,
+      "slug": "za-moroznym-steklom",
+      "title": "За морозным стеклом",
+      "desc": "Лицо в проталине ледяного узора, тёплый свет и руки у стекла.",
+      "category": "vzroslye",
+      "file": "img/za-moroznym-steklom.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-19",
+      "people": 1,
+      "points": [
+        [
+          53,
+          50
         ]
       ]
     }
