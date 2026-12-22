@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "note": "Единый каталог образов. Сайт собирает из него галерею, бот — галерею в Mini App и шаблоны для генерации. Правится скриптом scripts/catalog.py или руками.",
   "categories": [
     {
@@ -4066,6 +4066,485 @@
         [
           53,
           50
+        ]
+      ]
+    },
+    {
+      "id": 238,
+      "slug": "zimnie-podrugi",
+      "title": "Зимние подруги",
+      "desc": "Акварельные подруги в вязаных шапках щека к щеке на фоне снежного леса.",
+      "category": "podrugi",
+      "file": "img/zimnie-podrugi.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 2,
+      "points": [
+        [
+          38.1,
+          41.3
+        ],
+        [
+          67.9,
+          40.2
+        ]
+      ]
+    },
+    {
+      "id": 239,
+      "slug": "bokal-u-kamina",
+      "title": "Бокал у камина",
+      "desc": "Шоколадный шёлковый халат, бокал вина и тёплый свет камина.",
+      "category": "vzroslye",
+      "file": "img/bokal-u-kamina.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          57.3,
+          24.8
+        ]
+      ]
+    },
+    {
+      "id": 240,
+      "slug": "podarok-nad-golovoj",
+      "title": "Подарок над головой",
+      "desc": "Девочка в красном бархатном платье держит зелёный подарок с бантом над головой.",
+      "category": "deti",
+      "file": "img/podarok-nad-golovoj.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          50.0,
+          31.8
+        ]
+      ]
+    },
+    {
+      "id": 241,
+      "slug": "ryabinovaya-princessa",
+      "title": "Рябиновая принцесса",
+      "desc": "Русский наряд с золотым шитьём, бусы из рябины и снегирь на ветке.",
+      "category": "deti",
+      "file": "img/ryabinovaya-princessa.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          49.8,
+          37.9
+        ]
+      ]
+    },
+    {
+      "id": 242,
+      "slug": "yantarnye-snezhinki",
+      "title": "Янтарные снежинки",
+      "desc": "Иллюстрация: золотые локоны, белые снежинки и уютный вязаный свитер.",
+      "category": "newyear",
+      "file": "img/yantarnye-snezhinki.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          52.3,
+          40.4
+        ]
+      ]
+    },
+    {
+      "id": 243,
+      "slug": "hurma-v-snegu",
+      "title": "Хурма в снегу",
+      "desc": "Белый воротник, оранжевая хурма и россыпь снежинок среди золотых локонов.",
+      "category": "newyear",
+      "file": "img/hurma-v-snegu.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          53.7,
+          54.1
+        ]
+      ]
+    },
+    {
+      "id": 244,
+      "slug": "tihij-sekret",
+      "title": "Тихий секрет",
+      "desc": "Иллюстрация: оранжевая кепка, палец у губ и сердечки вокруг.",
+      "category": "newyear",
+      "file": "img/tihij-sekret.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          48.0,
+          41.2
+        ]
+      ]
+    },
+    {
+      "id": 245,
+      "slug": "pryanichnyj-drug",
+      "title": "Пряничный друг",
+      "desc": "Девочка в полосатом свитере обнимает огромного имбирного человечка под снегом.",
+      "category": "deti",
+      "file": "img/pryanichnyj-drug.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          59.9,
+          25.6
+        ]
+      ]
+    },
+    {
+      "id": 246,
+      "slug": "2027-zvezdnyj-blesk",
+      "title": "2027: звёздный блеск",
+      "desc": "Стразы «2027», хрустальные очки, ладошки у щёк и подарок у ёлки.",
+      "category": "deti",
+      "file": "img/2027-zvezdnyj-blesk.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          51.0,
+          49.9
+        ]
+      ]
+    },
+    {
+      "id": 247,
+      "slug": "olen-v-ognyah",
+      "title": "Олень в огнях",
+      "desc": "Красный свитер, расписные сапоги и сияющий олень под надписью Happy New Year.",
+      "category": "novyj-god",
+      "file": "img/olen-v-ognyah.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          50.7,
+          30.0
+        ]
+      ]
+    },
+    {
+      "id": 248,
+      "slug": "otkrytka-s-kozlikom-v-shapke",
+      "title": "Открытка: с козликом в шапке",
+      "desc": "Акварельная открытка «С Новым Годом!»: девочка в оранжевом пальто обнимает козлика.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-s-kozlikom-v-shapke.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          59.5,
+          35.2
+        ]
+      ]
+    },
+    {
+      "id": 249,
+      "slug": "otkrytka-v-shube-i-naushnikah",
+      "title": "Открытка: в шубе и наушниках",
+      "desc": "Акварельная открытка «С Новым Годом!»: коричневая шуба, пушистые наушники и ель.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-v-shube-i-naushnikah.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          47.8,
+          28.4
+        ]
+      ]
+    },
+    {
+      "id": 250,
+      "slug": "otkrytka-new-year-s-kozlyonkom",
+      "title": "Открытка: New Year с козлёнком",
+      "desc": "Акварельная открытка с надписью New Year: женщина в бордовом платье держит козлёнка с бантом.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-new-year-s-kozlyonkom.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          52.9,
+          28.7
+        ]
+      ]
+    },
+    {
+      "id": 251,
+      "slug": "raduzhnyj-sviter",
+      "title": "Радужный свитер",
+      "desc": "Пышные кудри, разноцветный пушистый свитер и большие серьги-кольца на розовом фоне.",
+      "category": "vzroslye",
+      "file": "img/raduzhnyj-sviter.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          53.5,
+          27.8
+        ]
+      ]
+    },
+    {
+      "id": 252,
+      "slug": "rozovyj-neon",
+      "title": "Розовый неон",
+      "desc": "Розовый кардиган с помпонами, белые брюки и неоновые полосы на студийном фоне.",
+      "category": "vzroslye",
+      "file": "img/rozovyj-neon.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          51.0,
+          21.5
+        ]
+      ]
+    },
+    {
+      "id": 253,
+      "slug": "serebryanyj-surpriz",
+      "title": "Серебряный сюрприз",
+      "desc": "Серебряное платье, удивлённый взгляд и ладони на стекле огромного ёлочного шара.",
+      "category": "elka",
+      "file": "img/serebryanyj-surpriz.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          48.8,
+          38.8
+        ]
+      ]
+    },
+    {
+      "id": 254,
+      "slug": "krasnyj-shar-vo-dvorce",
+      "title": "Красный шар во дворце",
+      "desc": "Красный комбинезон и белые кроссовки внутри прозрачного шара с алым бантом.",
+      "category": "newyear",
+      "file": "img/krasnyj-shar-vo-dvorce.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          50.7,
+          36.9
+        ]
+      ]
+    },
+    {
+      "id": 255,
+      "slug": "otrazhenie-zimy",
+      "title": "Отражение зимы",
+      "desc": "Синий свитер, белые джинсы и еловая веточка в руках — портрет внутри прозрачного шара.",
+      "category": "elka",
+      "file": "img/otrazhenie-zimy.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          55.1,
+          45.6
+        ]
+      ]
+    },
+    {
+      "id": 256,
+      "slug": "izumrudnye-ogni",
+      "title": "Изумрудные огни",
+      "desc": "Изумрудное платье с гирляндой огоньков, снежный вечер и тёплый свет беседки.",
+      "category": "newyear",
+      "file": "img/izumrudnye-ogni.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          47.3,
+          22.0
+        ]
+      ]
+    },
+    {
+      "id": 257,
+      "slug": "vecher-pod-elkoj",
+      "title": "Вечер под ёлкой",
+      "desc": "Серый свитер с бантами, алые губы и уютный вечер у камина с нарядной ёлкой.",
+      "category": "newyear",
+      "file": "img/vecher-pod-elkoj.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          46.9,
+          29.3
+        ]
+      ]
+    },
+    {
+      "id": 258,
+      "slug": "belaya-sputnica",
+      "title": "Белая спутница",
+      "desc": "Белая шуба, золотая юбка и козочка с колокольчиком на заснеженном крыльце.",
+      "category": "novyj-god",
+      "file": "img/belaya-sputnica.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          44.8,
+          31.6
+        ]
+      ]
+    },
+    {
+      "id": 259,
+      "slug": "2027-chernoe-zoloto",
+      "title": "2027: чёрное золото",
+      "desc": "Чёрное платье с пышными рукавами, золотые цифры 2027, карусельная лошадка и свечи.",
+      "category": "vzroslye",
+      "file": "img/2027-chernoe-zoloto.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          26.4,
+          15.7
+        ]
+      ]
+    },
+    {
+      "id": 260,
+      "slug": "serebryanaya-kozochka",
+      "title": "Серебряная козочка",
+      "desc": "Девушка выглядывает из-за ёлки с серебряными шарами, а козочка в ожерелье «2027» — рядом.",
+      "category": "novyj-god",
+      "file": "img/serebryanaya-kozochka.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          52.4,
+          27.0
+        ]
+      ]
+    },
+    {
+      "id": 261,
+      "slug": "otkrytka-snegurochka-s-kozlyonkom",
+      "title": "Открытка: Снегурочка с козлёнком",
+      "desc": "Голубая открытка «С Новым годом!»: Снегурочка в пушистой шапке обнимает козлёнка в красном шарфе.",
+      "category": "otkrytki",
+      "file": "img/otkrytka-snegurochka-s-kozlyonkom.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          51.4,
+          45.1
+        ]
+      ]
+    },
+    {
+      "id": 262,
+      "slug": "oranzhevoe-chudo",
+      "title": "Оранжевое чудо",
+      "desc": "Оранжевая шуба, козочка в вязаной шапке и апельсиновое дерево в снежном городе.",
+      "category": "novyj-god",
+      "file": "img/oranzhevoe-chudo.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-22",
+      "people": 1,
+      "points": [
+        [
+          54.8,
+          27.0
         ]
       ]
     }
