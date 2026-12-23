@@ -4645,6 +4645,14 @@
         {
           "file": "img/oldmaster/ex1.webp",
           "label": "Кавалер в красном банте"
+        },
+        {
+          "file": "img/oldmaster/ex2.webp",
+          "label": "Дама в красном"
+        },
+        {
+          "file": "img/oldmaster/ex3.webp",
+          "label": "Королева ночи"
         }
       ]
     },
