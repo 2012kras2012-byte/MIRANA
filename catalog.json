@@ -76,6 +76,31 @@
       "id": "vyshivka",
       "title": "Вышивка",
       "desc": "Любое ваше фото превращается в вышитую картину."
+    },
+    {
+      "id": "oldmaster",
+      "title": "Старый мастер",
+      "desc": "Парадный портрет маслом в духе великих живописцев."
+    },
+    {
+      "id": "vitrazh",
+      "title": "Витраж",
+      "desc": "Портреты из сияющего цветного стекла."
+    },
+    {
+      "id": "popart",
+      "title": "Поп-арт",
+      "desc": "Шелкография, яркие краски и четыре портрета в одном."
+    },
+    {
+      "id": "wool",
+      "title": "Войлок",
+      "desc": "Тёплые шерстяные портреты-барельефы."
+    },
+    {
+      "id": "starry",
+      "title": "Звёздная ночь",
+      "desc": "Портреты маслом в стиле Винсента Ван Гога."
     }
   ],
   "items": [
@@ -2834,6 +2859,21 @@
           50,
           25
         ]
+      ],
+      "kind": "knit",
+      "examples": [
+        {
+          "file": "img/knit/ex1.webp",
+          "label": "Семья"
+        },
+        {
+          "file": "img/knit/ex2.webp",
+          "label": "Девочка с собакой"
+        },
+        {
+          "file": "img/knit/ex3.webp",
+          "label": "Бабушка"
+        }
       ]
     },
     {
@@ -4570,6 +4610,126 @@
           50,
           25
         ]
+      ],
+      "kind": "embroidery",
+      "examples": [
+        {
+          "file": "img/vyshivka/ex1.webp",
+          "label": "Девушка"
+        },
+        {
+          "file": "img/vyshivka/ex2.webp",
+          "label": "Зимний портрет"
+        },
+        {
+          "file": "img/vyshivka/ex3.webp",
+          "label": "Женщина с собакой"
+        }
+      ]
+    },
+    {
+      "id": 264,
+      "slug": "ego-siyatelstvo",
+      "title": "Его Сиятельство",
+      "desc": "Ваше фото — парадный портрет маслом, как из старой галереи.",
+      "category": "oldmaster",
+      "file": "img/ego-siyatelstvo.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-23",
+      "people": 1,
+      "points": [],
+      "kind": "great_great",
+      "examples": [
+        {
+          "file": "img/oldmaster/ex1.webp",
+          "label": "Кавалер в красном банте"
+        }
+      ]
+    },
+    {
+      "id": 265,
+      "slug": "cvetnoj-vitrazh",
+      "title": "Цветной витраж",
+      "desc": "Ваше фото — витражный портрет из сияющего цветного стекла.",
+      "category": "vitrazh",
+      "file": "img/cvetnoj-vitrazh.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-23",
+      "people": 1,
+      "points": [],
+      "kind": "stained_glass",
+      "examples": [
+        {
+          "file": "img/vitrazh/ex1.webp",
+          "label": "Хаски с голубыми глазами"
+        }
+      ]
+    },
+    {
+      "id": 266,
+      "slug": "popart-kvartet",
+      "title": "Поп-арт квартет",
+      "desc": "Четыре ярких поп-арт портрета из одного вашего фото.",
+      "category": "popart",
+      "file": "img/popart-kvartet.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-23",
+      "people": 1,
+      "points": [],
+      "kind": "pop_art",
+      "examples": [
+        {
+          "file": "img/popart/ex1.webp",
+          "label": "Далматин крупным планом"
+        }
+      ]
+    },
+    {
+      "id": 267,
+      "slug": "teplyj-vojlok",
+      "title": "Тёплый войлок",
+      "desc": "Ваше фото — мягкий шерстяной барельеф.",
+      "category": "wool",
+      "file": "img/teplyj-vojlok.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-23",
+      "people": 1,
+      "points": [],
+      "kind": "felt",
+      "examples": [
+        {
+          "file": "img/wool/ex1.webp",
+          "label": "Золотистый ретривер зимой"
+        }
+      ]
+    },
+    {
+      "id": 268,
+      "slug": "zvezdnaya-noch",
+      "title": "Звёздная ночь",
+      "desc": "Ваше фото — картина маслом в стиле Винсента Ван Гога.",
+      "category": "starry",
+      "file": "img/zvezdnaya-noch.webp",
+      "new": true,
+      "active": true,
+      "uses": 0,
+      "created": "2026-12-23",
+      "people": 1,
+      "points": [],
+      "kind": "starry_night",
+      "examples": [
+        {
+          "file": "img/starry/ex1.webp",
+          "label": "Ретривер на дне рождения"
+        }
       ]
     }
   ]
